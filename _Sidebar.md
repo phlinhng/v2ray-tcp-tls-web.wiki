@@ -5,7 +5,7 @@
     + [移动友好](./v2Ray-TCP-TLS-WEB一键脚本-指南#移动友好)
   + [2. 购买域名](./v2Ray-TCP-TLS-WEB一键脚本-指南#2-购买域名)
   + [3. 设置解析](./v2Ray-TCP-TLS-WEB一键脚本-指南#3-设置解析)
-+ [安装TCP+TLS+WEB新三件套](./v2Ray-TCP-TLS-WEB一键脚本-指南#前置准备#安装tcptlsweb新三件套)
++ [安装TCP+TLS+WEB新三件套](./安装TCP-TLS-WEB新三件套)
 + [其他功能](./v2Ray-TCP-TLS-WEB一键脚本-指南#其他功能)
 + [补充](./v2Ray-TCP-TLS-WEB一键脚本-指南#补充)
   + [aid和security的设置](./v2Ray-TCP-TLS-WEB一键脚本-指南#aid和security的选择)
