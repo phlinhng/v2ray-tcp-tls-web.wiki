@@ -86,7 +86,7 @@ vmess://eyJhZGQiOiJ3d3cuZXhhcG1sZS5jb20iLCJhaWQiOiIwIiwiaG9zdCI6IiIsImlkIjoiOGJk
 4) **显示vmess链接**: 显示v2rayN格式的vmess链接，适用v2RayNG, Shadowrocket, Pharos Pro
 5) **生成订阅**: 生成v2rayN格式的订阅链接，托管在v2Ray自身VPS的网站上，您的节点不会被偷
 6) **更新订阅**: 修改现有订阅链接的名称，也适用于手动修改`/etc/v2ray/config.json`后更新订阅(只支持读取本脚本所建立的预设格式)
-7) **安装加速脚本**: 安装[@chiakge/Linux-NetSpeed](https://github.com/chiakge/Linux-NetSpeed)提供的四合一加速脚本，感谢加速脚本作者。
+7) **安装加速脚本**: 安装[@chiakge/Linux-NetSpeed](/chiakge/Linux-NetSpeed)提供的四合一加速脚本，感谢加速脚本作者。
 8) **设置Swap**: 在预设没有开启swap的VPS上开启swap，对增加谷歌云稳定性与让谷歌云不再提示升配置有奇效
 
 ## 补充
@@ -103,15 +103,15 @@ vmess://eyJhZGQiOiJ3d3cuZXhhcG1sZS5jb20iLCJhaWQiOiIwIiwiaG9zdCI6IiIsImlkIjoiOGJk
 ### 我有很多节点要怎么管理
 安利我自己写的另一个工具 [Shawdowrockets 訂閱鏈接編輯器](https://www.phlinhng.com/b64-url-editor/)
 ### 脚本有bug/想让作者加的新功能要怎么反馈
-提[issue](/issues)
+提[issue](/phlinhng/v2ray-tcp-tls-web/issues)
 ### 新三件套是什么
 老三件套: WS+TLS+WEB。新三件套: TCP+TLS+WEB。
 ### TCP+TLS相比WS+TLS有什么好处
-[README](https://github.com/phlinhng/v2ray-tcp-tls-web/blob/master/README.md)有写
+[README](/phlinhng/v2ray-tcp-tls-web/blob/master/README.md)有写
 ### 新白话文教程说TLS分流器和v2Ray沟通采用DS效率更高，会考虑增加DS支持吗
 短期内不会，长期有可能。因为不同系统版本需要修改的`v2ray.service`内容都不一样，会增加编写和测试的工作量，等未来v2Ray官方脚本集成DS支持后再来做。
 ### 有WSS+WEB+CDN的脚本吗
-[@phlinhng/v2ray-caddy-cf](https://github.com/phlinhng/v2ray-caddy-cf)
+[@phlinhng/v2ray-caddy-cf](/phlinhng/v2ray-caddy-cf)
 ### WSS是什么意思
 WSS就是WS+TLS的简称
 ### 为什么REAME是英文
