@@ -20,7 +20,7 @@
 + 谷歌云香港机房 (谷歌云台湾机房绕香港，不推荐)    
 ps. 移动和香港PCCW有说不清道不明的py交易关系
 #### 灵车三巨头
-Cloudcone, Pacifirack, Justhost.ru 这三家都价格便宜、超售严重的商家，使用体验非常差勁，虽然便宜但是买了把钱丢水沟，俗称灵车。~~很适合建公益节点给朋友用
+Cloudcone, Pacifirack, Justhost.ru 这三家都价格便宜、超售严重的商家，使用体验非常差勁，虽然便宜但是买了等于把钱丢水沟，俗称灵车。~~很适合建公益节点给朋友用~~
 #### 被玩坏三巨头
 DigitalOcean, Linode, Vultr 这三家己经被广大人民群众玩坏了，是功夫王(GFW)重点关注清单，基本上很难开出能用的IP。
 ### 2. 购买域名
@@ -35,6 +35,7 @@ DigitalOcean, Linode, Vultr 这三家己经被广大人民群众玩坏了，是�
 因为TCP+TLS没办法套CDN，所以用域名服务商提供的DNS就好。如果要追求解析速度和稳定性可以将域名绑定到第三方DNS服务
 + [Cloudflare](https://www.cloudflare.com/): 即使不开CDN, Cloudflare依然可以作为一个优秀的DNS托管商，记得不要开启Proxied。
 + [DNSLA](https://www.dns.la/), [DNSDun](https://www.dnsdun.com/): 国内的免费智能DNS托管，注冊不用实名认证，绑定到国外主机不需要备案。    
+    
 ps. Cloudflare自2020年4月开始限制Freenom的tlD使用API，会影响自动申请证书，所以Freenom域名(即使是付费买的)无法搭配Cloudflare使用。
 
 ## 安装TCP+TLS+WEB新三件套
@@ -90,6 +91,14 @@ vmess://eyJhZGQiOiJ3d3cuZXhhcG1sZS5jb20iLCJhaWQiOiIwIiwiaG9zdCI6IiIsImlkIjoiOGJk
 2020开始的主流梯子，无论是v2Ray的TCP+TLS, WS+TLS, H2+TLS还是trojan都靠TLS保持伪装性和安全性。过去设置vmess的aid和加密方式是为了加密传输主体和避免被分析出协议特征，现在由于封包己由TLS加密，内部的vmess再设置加密己经没太大意义和好处，设置`aid=0`可以減少服务端内存占用、支持更多用户同时连接，`security=none`可以減少客户端耗电和因解密产生的延时。
 ### TCP加速算法要选哪个
 经评测BBRPlus和锐速效果最好，由于锐速是商业软件而且用的多倍发包算法会消耗更多流量，强烈推荐BBRPlus。
+### vmess链接复制后无法导入
+有些网页SSH(说的就是某GCP)会强制将过长文本分行造成复制出错，把vmess链接内容拼回同一行即可。
+### 有WS+TLS+WEB+CDN的脚本吗
+[@phlinhng/v2ray-caddy-cf](https://github.com/phlinhng/v2ray-caddy-cf)
+### WSS是什么意思
+WSS就是WS+TLS的简称
+### 为什么用繁体字
+為什麼要問這個問題
 
 ## 特别感谢
 v2Fly官方电报群、v2Fly官方水群
