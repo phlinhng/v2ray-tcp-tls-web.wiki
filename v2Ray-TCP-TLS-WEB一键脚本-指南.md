@@ -103,7 +103,7 @@ vmess://eyJhZGQiOiJ3d3cuZXhhcG1sZS5jb20iLCJhaWQiOiIwIiwiaG9zdCI6IiIsImlkIjoiOGJk
 ### 我有很多节点要怎么管理
 安利我自己写的另一个工具 [Shawdowrockets 訂閱鏈接編輯器](https://www.phlinhng.com/b64-url-editor/)
 ### 脚本有bug/想让作者加的新功能要怎么反馈
-提[issue](https://github.com/phlinhng/v2ray-tcp-tls-web/issues)
+提[issue](/issues)
 ### 新三件套是什么
 老三件套: WS+TLS+WEB。新三件套: TCP+TLS+WEB。
 ### TCP+TLS相比WS+TLS有什么好处
