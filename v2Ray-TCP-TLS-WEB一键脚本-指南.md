@@ -17,7 +17,8 @@
 移动以线路香港和台湾机房表现最好。但是移动奇葩在于是别家的好线路他家绕路，他家的好线路别家绕路，所以移动最好选移动友好或三网友好线路。
 + **香港方向**: Gigsgiscloud (HK-Global系列足矣), Kuaichedao, HKServersolution, Bandwagonhost, Dmit.io
 + **台湾方向**: Kuaichedao
-+ 谷歌云香港机房 (谷歌云台湾机房绕香港，不推荐)    
++ 谷歌云香港机房 (谷歌云台湾机房绕香港，不推荐)   
+ 
 ps. 移动和香港PCCW有说不清道不明的py交易关系
 #### 灵车三巨头
 Cloudcone, Pacifirack, Justhost.ru 这三家都价格便宜、超售严重的商家，使用体验非常差勁，虽然便宜但是买了等于把钱丢水沟，俗称灵车。~~很适合建公益节点给朋友用~~
@@ -52,6 +53,7 @@ wget -N --no-check-certificate https://raw.githubusercontent.com/phlinhng/v2ray-
 ```
 v2Ray TCP+TLS+WEB automated script v0.3.1
 author: phlinhng
+
 1) 安装TCP+TLS+WEB
 2) 更新v2Ray-core
 3) 卸载TCP+TLS+WEB
@@ -60,6 +62,7 @@ author: phlinhng
 6) 更新订阅
 7) 安装加速脚本
 8) 设置Swap
+
 选择操作[输入任意值或按Ctrl+C退出]: 1
 ```
 输入设置好A纪录的子域名，Enter 【将 www.exapmle.com 换成你的子域名】
