@@ -94,6 +94,8 @@ vmess://eyJhZGQiOiJ3d3cuZXhhcG1sZS5jb20iLCJhaWQiOiIwIiwiaG9zdCI6IiIsImlkIjoiOGJk
 2020开始的主流梯子，无论是v2Ray的TCP+TLS, WS+TLS, H2+TLS还是trojan都靠TLS保持伪装性和安全性。过去设置vmess的aid和加密方式是为了加密传输主体和避免被分析出协议特征，现在由于封包己由TLS加密，内部的vmess再设置加密己经没太大意义和好处。设置`aid=0`可以減少服务端内存占用、支持更多用户同时连接，`security=none`可以減少客户端耗电和因解密产生的延时。
 ### TCP加速算法要选哪个
 经评测BBRPlus和锐速效果最好，由于锐速是商业软件而且用的多倍发包算法会消耗更多流量，强烈推荐BBRPlus。
+### 安装加速脚本，重开机后服务器ssh 失联
+加速脚本的重开机指令和Ubuntu 18.04不相容，不要用脚本的重开机，用`sudo shutdown -r`自行重开即可解决。若问题依旧，请改用与脚本 相容的Debian 9或Ubuntu 16.04系统。
 ### vmess链接复制后无法导入
 有些网页SSH(说的就是某GCP)会强制将过长文本分行造成复制出错，把vmess链接内容拼回同一行即可。
 ### 能加入其他软件的订阅链接吗
