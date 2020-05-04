@@ -96,7 +96,7 @@ vmess://eyJhZGQiOiJ3d3cuZXhhcG1sZS5jb20iLCJhaWQiOiIwIiwiaG9zdCI6IiIsImlkIjoiOGJk
 ### 能加入其他软件的订阅链接吗
 有这个规划，未来版本会加上
 ### 我有很多节点要怎么管理
-安利我自己写的另一个工具[Shawdowrockets 訂閱鏈接編輯器](https://www.phlinhng.com/b64-url-editor/)
+安利我自己写的另一个工具 [Shawdowrockets 訂閱鏈接編輯器](https://www.phlinhng.com/b64-url-editor/)
 ### 脚本有bug/想让作者加的新功能要怎么反馈
 提issue(https://github.com/phlinhng/v2ray-tcp-tls-web/issues)
 ### 有WS+TLS+WEB+CDN的脚本吗
