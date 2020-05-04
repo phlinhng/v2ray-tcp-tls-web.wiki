@@ -76,7 +76,7 @@ vmess://eyJhZGQiOiJ3d3cuZXhhcG1sZS5jb20iLCJhaWQiOiIwIiwiaG9zdCI6IiIsImlkIjoiOGJk
 如果域名解析正确，此时可以用浏灠器打开`www.exapmle.com`，出现伪装站点代表安装成功。若域名解析打错了，只要再執行一次`安装TCP+TLS+WEB`即可，脚本会自动检验有没有安装过v2Ray和tls分流器，若己安装过就不会重复安装。
 
 ## 其他功能
-其他功能的用法就不用教了，简单介绍一下。
+其他功能的用法就不教了，简单介绍一下。
 1) **安装TCP+TLS+WEB**: 就是安装，如果域名解析打错或是想要修改可以執行此行重新生成配置。
 2) **更新v2Ray-core**: 使用v2Ray官方脚本更新v2Ray-core二进制文件
 3) **卸载TCP+TLS+WEB**: 完全卸载v2Ray-core, tls-shunt-prxoy, nginx并删除所有依赖与配置文件。（目前卸载nginx后再重装会有玄学问题，未来考虑用docker版本替代dkpg版来解决）
