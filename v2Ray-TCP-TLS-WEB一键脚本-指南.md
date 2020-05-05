@@ -39,7 +39,7 @@ DigitalOcean, Linode, Vultr 这三家己经被广大人民群众玩坏了，是�
     
 ps. Cloudflare自2020年4月开始限制Freenom的tlD使用API，会影响自动申请证书，所以Freenom域名(即使是付费买的)无法搭配Cloudflare使用。
 
-## 安装TCP+TLS+WEB新三件套
+## [安装TCP+TLS+WEB新三件套](./安装TCP-TLS-WEB新三件套)
 设置好域名解析后，就可以开始进行TCP+TLS+WEB新三件套的安装。    
 先安装wget
 ```
