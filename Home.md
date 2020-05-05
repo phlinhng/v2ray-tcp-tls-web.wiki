@@ -4,7 +4,7 @@
 ## 电报交流群
 https://t.me/v2rayAgent
 
-## 公益电报代理
+## 公益电报代理 (使用方法: 复制链接到任意TG对话框中然后点击)
 + https://t.me/proxy?server=173.82.120.124&port=443&secret=7t2J3sBJ/TaFE2DWz9e/2ox0dmF4NC5zaW5haW1nLmNu
 
 ps1. 公益电报代理使用大陆域名作为伪装header，在代理软件中被判断为直连是正常现象    
