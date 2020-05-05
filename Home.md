@@ -8,4 +8,4 @@ https://t.me/v2rayAgent
 + https://t.me/proxy?server=173.82.120.124&port=443&secret=7t2J3sBJ/TaFE2DWz9e/2ox0dmF4NC5zaW5haW1nLmNu
 
 ps1. 公益电报代理使用大陆域名作为伪装header，在代理软件中被判断为直连是正常现象    
-ps2. 公益电报代理使用灵车vps改装而成，随时可能因作者不想续费或IP被牆而失效，能用就用，不能用就算了
+ps2. 公益电报代理係灵车vps改装而成，随时可能因作者不想续费或IP被牆而失效，能用就用，不能用就算了
