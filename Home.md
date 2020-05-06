@@ -5,7 +5,7 @@ bash <(curl -sSL https://raw.githubusercontent.com/phlinhng/v2ray-tcp-tls-web/ma
 
 ## 公告
 ### 2020-05-06
-新版本开发中，预计5/12上线。会将nginx换成caddy v1，并增加设置电报代理、支持其他客户端的订阅链接等功能。
+新版本开发中，预计5/12上线。会将nginx换成caddy v1，并增加一键卸载阿里云盾、设置电报代理、支持其他客户端的订阅链接等功能。
 
 ## 教程
 [v2Ray-TCP-TLS-WEB一键脚本-指南](./v2Ray-TCP-TLS-WEB一键脚本-指南)
