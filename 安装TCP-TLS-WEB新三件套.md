@@ -5,7 +5,7 @@ sudo apt-get install wget -y
 ```
 下载并執行脚本
 ```
-wget -N --no-check-certificate https://raw.githubusercontent.com/phlinhng/v2ray-tcp-tls-web/master/v2.sh && chmod +x v2.sh && ./v2.sh
+wget -O- https://raw.githubusercontent.com/phlinhng/v2ray-tcp-tls-web/master/v2.sh | bash
 ```
 出现以下选单时，输入1然后回车
 ```
