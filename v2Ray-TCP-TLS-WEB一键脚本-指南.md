@@ -38,7 +38,7 @@ DigitalOcean, Linode, Vultr 这三家己经被广大人民群众玩坏了，是�
 #### DNS服务推荐
 因为TCP+TLS没办法套CDN，所以用域名服务商提供的DNS就好。如果要追求解析速度和稳定性可以将域名绑定到第三方DNS服务
 + [Cloudflare](https://www.cloudflare.com/): 即使不开CDN，Cloudflare依然可以作为一个优秀的DNS托管商，记得不要开启Proxied。
-+ [DNSPod国际版](https://www.dnspod.com/): 需要挂代理+英文浏览器语言注冊，只要提供邮箱即可注冊。无论解析生效和查询速度皆比Freenom的预设DNS快很多，强烈推荐给用Freenom域名的人。
++ [DNSPod国际版](https://www.dnspod.com/): 注冊需要挂代理+英文浏览器语言，只要提供邮箱即可。无论解析生效和查询速度皆比Freenom的预设DNS快很多，强烈推荐给用Freenom域名的人。
 + [DNSLA](https://www.dns.la/), [DNSDun](https://www.dnsdun.com/): 国内的免费智能DNS托管，注冊不用实名认证，绑定到国外主机不需要备案。    
     
 ps. Cloudflare自2020年4月开始限制Freenom的tlD使用API，会影响自动申请证书，所以Freenom域名(即使是付费买的)无法搭配Cloudflare使用。
