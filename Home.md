@@ -4,9 +4,12 @@ bash <(curl -sSL https://raw.githubusercontent.com/phlinhng/v2ray-tcp-tls-web/ma
 ```
 
 ## 功能
-1. 一键安装v2Ray TCP+TLS+WEB
-2. 自动生成vmess链接与订阅链接
-3. 集成VPS工具：开启swap、安装TCP加速内核
++ **一键安装**
+  + 一键安装 v2Ray TCP+TLS+WEB
++ **订阅链接**
+  + 自动生成vmess链接与订阅链接
++ **装机工具**
+  + 开启swap、安装TCP加速内核
 
 ## 公告
 ### 2020-05-06
