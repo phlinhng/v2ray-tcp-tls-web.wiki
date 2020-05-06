@@ -1,7 +1,12 @@
-## 使用
+## v2Ray TCP+TLS+Web 一键脚本
 ```
 bash <(curl -sSL https://raw.githubusercontent.com/phlinhng/v2ray-tcp-tls-web/master/v2.sh)
 ```
+
+## 功能
+1. 一键安装v2Ray TCP+TLS+WEB
+2. 自动生成vmess链接与订阅链接
+3. 集成VPS工具：开启swap、安装TCP加速内核
 
 ## 公告
 ### 2020-05-06
