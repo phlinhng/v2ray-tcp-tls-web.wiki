@@ -1,4 +1,4 @@
-# v2Ray TCP+TLS+Web 一键脚本
+## v2Ray TCP+TLS+Web 一键脚本
 ```
 bash <(curl -sSL https://raw.githubusercontent.com/phlinhng/v2ray-tcp-tls-web/master/v2.sh)
 ```
