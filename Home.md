@@ -11,6 +11,8 @@ bash <(curl -sL https://raw.githubusercontent.com/phlinhng/v2ray-tcp-tls-web/mas
 + **集成常用VPS指令**: 开启swap、安装TCP加速内核、测速脚本、卸载阿里云盾
 
 ## 公告
+### 2020-05-11
+新版本己发布，版本号v1.0。
 ### 2020-05-06
 新版本开发中，预计5/12上线。会将nginx换成caddy v1，并增加一键卸载阿里云盾、设置电报代理、支持其他客户端的订阅链接等功能。
 
