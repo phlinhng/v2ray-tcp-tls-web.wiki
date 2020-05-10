@@ -70,10 +70,10 @@ v2script
 2) **更新订阅**: 修改现有订阅链接的名称，也适用于手动修改`/etc/v2ray/config.json`后更新订阅(只支持读取本脚本所建立的预设格式)
 3) **显示订阅**: 显示订阅连接 (生成全平台订阅连接需要安装API，若未安装会询问是否要安装API)
 ### VPS工具箱
-1) 安装加速: 安装[@chiakge/Linux-NetSpeed](https://github.com/chiakge/Linux-NetSpeed)提供的四合一加速脚本，感谢加速脚本作者。
-2) 设置Swap: 在预设没有开启swap的VPS上开启swap，对增加谷歌云稳定性与让谷歌云不再提示升配置有奇效
-3) 卸载阿里云盾: 卸载阿里云安骑士相关组件，仅在阿里云VPS上有效
-4) 性能测试: 使用[@LemonBench/LemonBench](https://github.com/LemonBench/LemonBench)提供的测试脚本进行性能测试
+1) **安装加速**: 安装[@chiakge/Linux-NetSpeed](https://github.com/chiakge/Linux-NetSpeed)提供的四合一加速脚本，感谢加速脚本作者。
+2) **设置Swap**: 在预设没有开启swap的VPS上开启swap，对增加谷歌云稳定性与让谷歌云不再提示升配置有奇效
+3) **卸载阿里云盾**: 卸载阿里云安骑士相关组件，仅在阿里云VPS上有效
+4) **性能测试**: 使用[@LemonBench/LemonBench](https://github.com/LemonBench/LemonBench)提供的测试脚本进行性能测试
 
 ## 特别感谢
 v2Fly官方电报群、v2Fly官方水群、其他在README页面提到的个人或团体 与 愿意使用这个脚本的你们
