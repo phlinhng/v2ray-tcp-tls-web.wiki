@@ -67,36 +67,6 @@ v2script
 7) **安装加速脚本**: 安装[@chiakge/Linux-NetSpeed](/chiakge/Linux-NetSpeed)提供的四合一加速脚本，感谢加速脚本作者。
 8) **设置Swap**: 在预设没有开启swap的VPS上开启swap，对增加谷歌云稳定性与让谷歌云不再提示升配置有奇效
 
-## 补充
-### aid和security的选择
-2020开始的主流梯子，无论是v2Ray的TCP+TLS, WS+TLS, H2+TLS还是trojan都靠TLS保持伪装性和安全性。过去设置vmess的aid和加密方式是为了加密传输主体和避免被分析出协议特征，现在由于封包己由TLS加密，内部的vmess再设置加密己经没太大意义和好处。设置`aid=0`可以減少服务端内存占用、支持更多用户同时连接，`security=none`可以減少客户端耗电和因解密产生的延时。
-### TCP加速算法要选哪个
-经评测BBRPlus和锐速效果最好，由于锐速是商业软件而且用的多倍发包算法会消耗更多流量，强烈推荐BBRPlus。
-### 安装加速脚本，重开机后服务器ssh失联
-加速脚本的重开机指令和Ubuntu 18.04不相容，不要用脚本的重开机，用`sudo shutdown -r`自行重开即可解决。若问题依旧，请改用与脚本相容的Debian 9或Ubuntu 16.04系统。
-### vmess链接复制后无法导入
-有些网页SSH(说的就是某GCP)会强制将过长文本分行造成复制出错，把vmess链接内容拼回同一行即可。
-### 能加入其他软件的订阅链接吗
-有这个规划，未来版本会加上
-### 我有很多节点要怎么管理
-安利我自己写的另一个工具 [Shawdowrockets 訂閱鏈接編輯器](https://www.phlinhng.com/b64-url-editor/)
-### 脚本有bug/想让作者加的新功能要怎么反馈
-提[issue](/phlinhng/v2ray-tcp-tls-web/issues)
-### 新三件套是什么
-老三件套: WS+TLS+WEB。新三件套: TCP+TLS+WEB。
-### TCP+TLS相比WS+TLS有什么好处
-[README](/phlinhng/v2ray-tcp-tls-web/blob/master/README.md)有写
-### 新白话文教程说TLS分流器和v2Ray沟通采用DS效率更高，会考虑增加DS支持吗
-短期内不会，长期有可能。因为不同系统版本需要修改的`v2ray.service`内容都不一样，会增加编写和测试的工作量，等未来v2Ray官方脚本集成DS支持后再来做。
-### 有WSS+WEB+CDN的脚本吗
-[@phlinhng/v2ray-caddy-cf](/phlinhng/v2ray-caddy-cf)
-### WSS是什么意思
-WSS就是WS+TLS的简称
-### 为什么README是英文
-编程时用英语输入法比较方便，懒得切成中文
-### 为什么用繁体字
-為什麼要問這個問題
-
 ## 特别感谢
-v2Fly官方电报群、v2Fly官方水群
+v2Fly官方电报群、v2Fly官方水群、其他在README页面提到的个人或团体 与 愿意使用这个脚本的你们
 
