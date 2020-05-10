@@ -5,7 +5,7 @@ sudo apt-get install curl -y -qq
 ```
 下载并執行脚本
 ```
-ash <(curl -sL https://raw.githubusercontent.com/phlinhng/v2ray-tcp-tls-web/master/install.sh) && v2script
+bash <(curl -sL https://raw.githubusercontent.com/phlinhng/v2ray-tcp-tls-web/master/install.sh) && v2script
 ```
 出现以下选单时，输入1然后回车
 ```
