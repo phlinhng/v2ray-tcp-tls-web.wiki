@@ -9,7 +9,7 @@ bash <(curl -sL https://raw.githubusercontent.com/phlinhng/v2ray-tcp-tls-web/mas
 ```
 出现以下选单时，输入1然后回车
 ```
-v2Ray TCP+TLS+WEB automated script v0.3.1
+v2Ray TCP+TLS+WEB automated script v1.0
 author: phlinhng
 
 1) 安装TCP+TLS+WEB
