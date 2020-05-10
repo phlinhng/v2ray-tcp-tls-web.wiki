@@ -8,17 +8,6 @@ bash <(curl -sL https://raw.githubusercontent.com/phlinhng/v2ray-tcp-tls-web/mas
 + 支持设置电报代理(./电报代理)
 + 支持生成全客户端订阅链接
 + 集成常用VPS指令：开启swap、安装TCP加速内核、测速脚本、卸载阿里云盾
-+ **一键安装**
-  + 一键安装 v2Ray TCP+TLS+WEB
-+ **订阅链接**
-  + vmess链接
-  + 订阅链接
-+ [**电报代理**](./电报代理)
-+ **装机工具**
-  + 开启swap
-  + 安装TCP加速内核
-  + 测速脚本
-  + 卸载阿里云盾
 
 ## 公告
 ### 2020-05-06
