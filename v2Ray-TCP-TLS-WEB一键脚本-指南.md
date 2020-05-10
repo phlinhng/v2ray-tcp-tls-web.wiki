@@ -60,12 +60,11 @@ v2script
 其他功能的用法就不教了，简单介绍一下。
 1) **安装TCP+TLS+WEB**: 就是安装，如果域名解析打错或是想要修改可以執行此行重新生成配置。
 2) **更新v2Ray-core**: 使用v2Ray官方脚本更新v2Ray-core二进制文件
-3) **卸载TCP+TLS+WEB**: 完全卸载v2Ray-core, tls-shunt-prxoy, nginx并删除所有依赖与配置文件。（目前卸载nginx后再重装会有玄学问题，未来考虑用docker版本替代dkpg版来解决）
+3) **卸载TCP+TLS+WEB**: 完全卸载v2Ray-core, tls-shunt-prxoy, docker containers并删除所有依赖与配置文件。
 4) **显示vmess链接**: 显示v2rayN格式的vmess链接，适用v2RayNG, Shadowrocket, Pharos Pro
-5) **生成订阅**: 生成v2rayN格式的订阅链接，托管在v2Ray自身VPS的网站上，您的节点不会被偷
-6) **更新订阅**: 修改现有订阅链接的名称，也适用于手动修改`/etc/v2ray/config.json`后更新订阅(只支持读取本脚本所建立的预设格式)
-7) **安装加速脚本**: 安装[@chiakge/Linux-NetSpeed](/chiakge/Linux-NetSpeed)提供的四合一加速脚本，感谢加速脚本作者。
-8) **设置Swap**: 在预设没有开启swap的VPS上开启swap，对增加谷歌云稳定性与让谷歌云不再提示升配置有奇效
+5) **订阅管理**: 进入订阅管理工具
+6) **设置电报代理**: 设置电报代理
+7) **VPS工具**: 进入VPS工具箱
 
 ## 特别感谢
 v2Fly官方电报群、v2Fly官方水群、其他在README页面提到的个人或团体 与 愿意使用这个脚本的你们
