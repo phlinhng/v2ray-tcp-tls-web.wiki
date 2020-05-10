@@ -3,7 +3,7 @@
 bash <(curl -sL https://raw.githubusercontent.com/phlinhng/v2ray-tcp-tls-web/master/install.sh) && v2script
 ```
 ## 特色
-+ 全网第一个TCP+TLS+Web一键脚本
++ 全网第一个 TCP+TLS+Web 一键脚本
 + 默认采用[Domain Socket](https://guide.v2fly.org/advanced/tcp_tls_shunt_proxy.html#domain-socket)
   + 是的，这是一个 v2Ray TCP TLS Web DS 一键脚本
 + 设置[电报代理](./电报代理)
