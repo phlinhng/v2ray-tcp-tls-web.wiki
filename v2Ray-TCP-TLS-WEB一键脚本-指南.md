@@ -43,9 +43,9 @@ DigitalOcean, Linode, Vultr 这三家己经被广大人民群众玩坏了，是�
 
 ## [安装TCP+TLS+WEB新三件套](./安装TCP-TLS-WEB新三件套)
 设置好域名解析后，就可以开始进行TCP+TLS+WEB新三件套的安装。    
-先安装wget
+先安装curl
 ```
-sudo apt-get install wget -y
+sudo apt-get install wget -y -qq
 ```
 安装并執行脚本
 ```
