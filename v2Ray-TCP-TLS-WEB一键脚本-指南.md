@@ -25,12 +25,12 @@ Cloudcone, Pacifirack, RackNerd 这三家都属价格低廉、超售严重且使
 #### 被玩坏三巨头
 DigitalOcean, Linode, Vultr 这三家己经被广大人民群众玩坏了，是功夫王(GFW)重点关注清单，基本上很难开出能用的IP。
 ### 2. 购买域名
-++ 付费域名
++ 付费域名
   + [Namecheap](https://www.namecheap.com/)
   + [Godaddy](https://www.godaddy.com/)
   + [Google Domains](https://domains.google/)
   + 不要购买国内域名提供商的域名，你懂的。
-++ 免费域名
++ 免费域名
   + [Freenom免费域名](https://www.freenom.com/) 一次免费12个月，可以无限续期。需要全程挂美国IP全局梯子注冊，建议用手机操作。
   + [NCTU.ME domain](https://nctu.me/) 台湾交通大学提供的永久免费域名服务，注冊需要台湾身份证号码(输入号码验证即可)或交大学生身份
 ### 3. 设置解析
