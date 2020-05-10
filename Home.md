@@ -24,7 +24,7 @@ bash <(curl -sSL https://raw.githubusercontent.com/phlinhng/v2ray-tcp-tls-web/ma
 https://t.me/v2rayAgent
 
 ## 公益电报代理 (使用方法: 复制链接到任意TG对话框中然后点击)
-+ https://t.me/proxy?server=173.82.120.124&port=443&secret=7t2J3sBJ/TaFE2DWz9e/2ox0dmF4NC5zaW5haW1nLmNu
++ tg://proxy?server=open.appleid.nctu.me&port=443&secret=eea38dc785b04daa7e80b801d6a366ae0a70332e6d757369632e3132362e6e6574
 
 ps1. 公益电报代理使用大陆域名作为伪装header，在代理软件中被判断为直连是正常现象    
 ps2. 公益电报代理係灵车vps改装而成，随时可能因作者不想续费或IP被牆而失效，能用就用，不能用就算了
