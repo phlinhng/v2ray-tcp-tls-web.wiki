@@ -1,17 +1,24 @@
 ## v2Ray TCP+TLS+Web 一键脚本
 ```
-bash <(curl -sSL https://raw.githubusercontent.com/phlinhng/v2ray-tcp-tls-web/master/v2.sh)
+bash <(curl -sL https://raw.githubusercontent.com/phlinhng/v2ray-tcp-tls-web/master/install.sh) && v2script
 ```
-
-## 功能
+## 特色
++ 全网第一个TCP+TLS+Web一键脚本
++ 默认采用Domain Socket
++ 支持设置电报代理(./电报代理)
++ 支持生成全客户端订阅链接
++ 集成常用VPS指令：开启swap、安装TCP加速内核、测速脚本、卸载阿里云盾
 + **一键安装**
   + 一键安装 v2Ray TCP+TLS+WEB
 + **订阅链接**
   + vmess链接
   + 订阅链接
++ [**电报代理**](./电报代理)
 + **装机工具**
   + 开启swap
   + 安装TCP加速内核
+  + 测速脚本
+  + 卸载阿里云盾
 
 ## 公告
 ### 2020-05-06
