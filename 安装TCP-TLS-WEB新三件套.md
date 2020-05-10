@@ -1,11 +1,11 @@
 设置好域名解析后，就可以开始进行TCP+TLS+WEB新三件套的安装。    
-先安装wget
+先安装curl (`-qq`是quiet mode的意思)
 ```
-sudo apt-get install wget -y
+sudo apt-get install curl -y -qq
 ```
 下载并執行脚本
 ```
-wget -O- https://raw.githubusercontent.com/phlinhng/v2ray-tcp-tls-web/master/v2.sh | bash
+ash <(curl -sL https://raw.githubusercontent.com/phlinhng/v2ray-tcp-tls-web/master/install.sh) && v2script
 ```
 出现以下选单时，输入1然后回车
 ```
@@ -16,10 +16,9 @@ author: phlinhng
 2) 更新v2Ray-core
 3) 卸载TCP+TLS+WEB
 4) 显示vmess链接
-5) 生成订阅
-6) 更新订阅
-7) 安装加速脚本
-8) 设置Swap
+5) 管理订阅
+6) 设置电报代理
+7) VPS工具
 
 选择操作[输入任意值或按Ctrl+C退出]: 1
 ```
@@ -27,7 +26,7 @@ author: phlinhng
 ```
 解析到本VPS的域名: www.example.com
 ```
-大约30秒后会出现以下信息，代表安装完成。
+大约1分钟后会出现以下信息，代表安装完成。
 ```
 安装TCP+TLS+WEB成功!
 www.exapmle.com:443
