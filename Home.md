@@ -12,7 +12,7 @@ bash <(curl -sL https://raw.githubusercontent.com/phlinhng/v2ray-tcp-tls-web/mas
 
 ## 公告
 ### 2020-05-11
-新版本己发布，版本号v1.0。
+新版本己发布，版本号v1.0。不兼容v0.x版本，建议使用旧版本的用户重装系统后再安装新版。
 ### 2020-05-06
 新版本开发中，预计5/12上线。会将nginx换成caddy v1，并增加一键卸载阿里云盾、设置电报代理、支持其他客户端的订阅链接等功能。
 
