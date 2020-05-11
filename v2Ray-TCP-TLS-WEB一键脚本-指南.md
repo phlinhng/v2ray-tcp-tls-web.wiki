@@ -73,7 +73,7 @@ v2script
 1) **安装加速**: 安装[@chiakge/Linux-NetSpeed](https://github.com/chiakge/Linux-NetSpeed)提供的四合一加速脚本，感谢加速脚本作者。
 2) **设置Swap**: 在预设没有开启swap的VPS上开启swap，对增加谷歌云稳定性与让谷歌云不再提示升配置有奇效
 3) **卸载阿里云盾**: 卸载阿里云安骑士相关组件，仅在阿里云VPS上有效
-4) **性能测试**: 使用[@LemonBench/LemonBench](https://github.com/LemonBench/LemonBench)提供的测试脚本进行性能测试，感测速脚本作者。
+4) **性能测试**: 使用[@LemonBench/LemonBench](https://github.com/LemonBench/LemonBench)提供的测试脚本进行性能测试，感谢测速脚本作者。
 
 ## 特别感谢
 v2Fly官方电报群、v2Fly官方电报水群、其他在README页面提到的个人或团体 与 愿意使用这个脚本的你们
