@@ -11,6 +11,8 @@ bash <(curl -sL https://raw.githubusercontent.com/phlinhng/v2ray-tcp-tls-web/mas
 + **集成常用VPS指令**: 开启swap、安装TCP加速内核、测速脚本、卸载阿里云盾
 
 ## 公告
+### 2020-05-12
+发现API转换后的其他软件订阅链接不好用（能用但是不好用），由于本人现在无力另外造API，之后会写个远程订阅转换器供Quantumult X用户使用，写好发后教程在本项目wiki页面。
 ### 2020-05-11
 新版本己发布，版本号v1.0。不兼容v0.x版本，建议使用旧版本的用户重装系统后再安装新版。
 ### 2020-05-06
