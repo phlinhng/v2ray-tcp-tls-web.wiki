@@ -32,7 +32,7 @@ docker run -d --restart=always -p 127.0.0.1:25500:25500 -v /usr/local/etc/v2scri
 https://t.me/v2rayAgent
 
 ## 公益电报代理 (使用方法: 复制链接到任意TG对话框中然后点击)
-+ tg://proxy?server=open.appleid.nctu.me&port=443&secret=eea38dc785b04daa7e80b801d6a366ae0a70332e6d757369632e3132362e6e6574
++ tg://proxy?server=open.appleid.nctu.me&port=443&secret=eeb3fe3d16e7083b7e0e101938ba3088d570332e6d757369632e3132362e6e6574
 
 ps1. 公益电报代理使用大陆域名作为伪装header，在代理软件中被判断为直连是正常现象    
 ps2. 公益电报代理係灵车vps改装而成，随时可能因作者不想续费或IP被牆而失效，能用就用，不能用就算了
