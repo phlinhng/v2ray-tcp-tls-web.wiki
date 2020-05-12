@@ -15,7 +15,7 @@ bash <(curl -sL https://raw.githubusercontent.com/phlinhng/v2ray-tcp-tls-web/mas
 v1.0.2发布，修复API产生的配置文件内链接错误的bug。安装v1.0版本的可以用以下指令手动修复
 ```
 wget -q https://raw.githubusercontent.com/phlinhng/v2ray-tcp-tls-web/master/config/pref.ini -O /tmp/pref.ini
-sed -i "s/FAKECONFIGPREFIX/https:\/\/$(jq --raw-output '.sub.api.tlsHeader' '/usr/local/etc/v2script/config.json | tr -d '\n')/g" /tmp/pref.ini
+sed -i "s/FAKECONFIGPREFIX/https:\/\/$(jq --raw-output '.sub.api.tlsHeader' '/usr/local/etc/v2script/config.json' | tr -d '\n')/g" /tmp/pref.ini
 mv /tmp/pref.ini /usr/local/etc/v2script/pref.ini
 docker run -d --restart=always -p 127.0.0.1:25500:25500 -v /usr/local/etc/v2script/pref.ini:/base/pref.ini tindy2013/subconverter:latest
 ```
