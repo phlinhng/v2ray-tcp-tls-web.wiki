@@ -7,6 +7,7 @@
   + [3. 设置解析](./v2Ray-TCP-TLS-WEB一键脚本-指南#3-设置解析)
 + [安装TCP+TLS+WEB新三件套](./安装TCP-TLS-WEB新三件套)
 + [功能简介](./v2Ray-TCP-TLS-WEB一键脚本-指南#功能简介)
+  + [电报代理](./电报代理)
 + [补充](./问答)
   + [aid和security的设置](./问答#aid和security的选择)
   + [TCP加速算法要选哪个](./问答#tcp加速算法要选哪个)
