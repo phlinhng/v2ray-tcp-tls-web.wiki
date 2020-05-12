@@ -11,6 +11,14 @@ bash <(curl -sL https://raw.githubusercontent.com/phlinhng/v2ray-tcp-tls-web/mas
 + **集成常用VPS指令**: 开启swap、安装TCP加速内核、测速脚本、卸载阿里云盾
 
 ## 公告
+### 2020-05-12
+v1.0.2发布，修复API产生的配置文件内链接错误的bug。安装v1.0版本的可以用以下指令手动修复
+```
+wget -q https://raw.githubusercontent.com/phlinhng/v2ray-tcp-tls-web/master/config/pref.ini -O /tmp/pref.ini
+sed -i "s/FAKECONFIGPREFIX/https:\/\/$(jq --raw-output '.sub.api.tlsHeader' '/usr/local/etc/v2script/config.json | tr -d '\n')/g" /tmp/pref.ini
+mv /tmp/pref.ini /usr/local/etc/v2script/pref.ini
+docker run -d --restart=always -p 127.0.0.1:25500:25500 -v /usr/local/etc/v2script/pref.ini:/base/pref.ini tindy2013/subconverter:latest
+```
 ### 2020-05-11
 新版本己发布，版本号v1.0。不兼容v0.x版本，建议使用旧版本的用户重装系统后再安装新版。
 ### 2020-05-06
