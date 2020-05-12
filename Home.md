@@ -33,6 +33,7 @@ https://t.me/v2rayAgent
 
 ## 公益电报代理 (使用方法: 复制链接到任意TG对话框中然后点击)
 + tg://proxy?server=open.appleid.nctu.me&port=443&secret=eeb3fe3d16e7083b7e0e101938ba3088d570332e6d757369632e3132362e6e6574
++ tg://proxy?server=23.106.143.214&port=8443&secret=eef228c13a2f9f3638561363d1c827f2107777772e62616964752e636f6d
 
 ps1. 公益电报代理使用大陆域名作为伪装header，在代理软件中被判断为直连是正常现象    
 ps2. 公益电报代理係灵车vps改装而成，随时可能因作者不想续费或IP被牆而失效，能用就用，不能用就算了
