@@ -12,7 +12,7 @@ bash <(curl -sL https://raw.githubusercontent.com/phlinhng/v2ray-tcp-tls-web/mas
 
 ## 公告
 ### 2020-05-13
-v1.0.4发布，解决设置电报代理后caddy和subconverter不会自动重启的问题。
+v1.0.4发布，解决设置电报代理或订阅API后caddy和subconverter不会自动重启的问题。
 ### 2020-05-12
 v1.0.2发布，修复API产生的配置文件内链接错误的bug。安装v1.0版本的可以用以下指令手动修复
 ```
