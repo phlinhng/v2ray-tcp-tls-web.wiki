@@ -27,6 +27,5 @@ $(jq '.mtproto.installed' /usr/local/etc/v2script/config.json) == "true" 2>/dev/
 ```sh
 docker rm $(docker stop $(docker ps -q --filter ancestor=tindy2013/subconverter) 2>/dev/null) 2>/dev/null ; \
 $(jq '.sub.api.installed' /usr/local/etc/v2script/config.json) == "true" 2>/dev/null \
-&& docker run -d --restart=always -p 127.0.0.1:25500:25500 \
--v /usr/local/etc/v2script/pref.ini:/base/pref.ini tindy2013/subconverter:latest
+&& docker run -d --restart=always -p 127.0.0.1:25500:25500 -v /usr/local/etc/v2script/pref.ini:/base/pref.ini tindy2013/subconverter:latest
 ```
