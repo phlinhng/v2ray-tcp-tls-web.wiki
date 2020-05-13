@@ -17,7 +17,7 @@ bash <(curl -sL https://raw.githubusercontent.com/phlinhng/v2ray-tcp-tls-web/mas
 
 ## 公告
 ### 2020-05-14
-VPS工具箱增加开启原版BBR选项，供Ubuntu 18.04以上系统采用。根据[测试](https://roov.org/2020/03/bbr-bbrplus-bbr2/)，原版BBR在5.x内核上的表现大幅贏过BBRPlus@4.14。
+VPS工具箱增加开启原版BBR选项，供Ubuntu 18.04以上系统采用。根据[测试](https://roov.org/2020/03/bbr-bbrplus-bbr2/)，原版BBR在5.x内核上的表现大幅贏过BBRPlus@4.14。系统为Ubuntu 18.04和4.15内核的可以参考[此教程](./Ubuntu-18.04升级内核至5.3并开启原版BBR)更新内核。
 ### 2020-05-13
 v1.0.4发布，解决设置电报代理或订阅API后mtg/caddy/subconverter不会自动重启的问题。
 ### 2020-05-12
