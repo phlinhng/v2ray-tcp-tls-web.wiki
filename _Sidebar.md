@@ -12,3 +12,5 @@
   + [aid和security的设置](./问答#aid和security的选择)
   + [TCP加速算法要选哪个](./问答#tcp加速算法要选哪个)
   + [vmess链接复制后无法导入](./问答#vmess链接复制后无法导入)
+  + [Docker排错](./Docker排错)
+  + [Ubuntu 18.04升级内核至5.3并开启原版BBR](./Ubuntu-18.04升级内核至5.3并开启原版BBR)
