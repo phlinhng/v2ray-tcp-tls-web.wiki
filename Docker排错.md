@@ -21,7 +21,8 @@ caddy没有重启只会影响伪装站(在地址栏输入域名自动跳转https
 ```sh
 docker rm $(docker stop $(docker ps -q --filter ancestor=nineseconds/mtg) 2>/dev/null) 2>/dev/null ; \
 $(jq '.mtproto.installed' /usr/local/etc/v2script/config.json) == "true" 2>/dev/null \
-&& docker run -d --restart=always --name mtg --ulimit nofile=51200:51200 -p 127.0.0.1:3128:3128 \ nineseconds/mtg:latest run "$(jq --raw-output '.mtproto.secret' /usr/local/etc/v2script/config.json 2>/dev/null | tr -d '\n')"
+&& docker run -d --restart=always --name mtg --ulimit nofile=51200:51200 -p 127.0.0.1:3128:3128 \ 
+nineseconds/mtg:latest run "$(jq --raw-output '.mtproto.secret' /usr/local/etc/v2script/config.json 2>/dev/null | tr -d '\n')"
 ```
 ## 重启订阅API
 ```sh
