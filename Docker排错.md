@@ -4,7 +4,8 @@
 ```sh
 docker container ls -a
 ```
-检查`abiosoft/caddy`、`nineseconds/mtg`、`tindy2013/subconverter`是否都己经启动了。也可以利用`grep`过滤
+检查`abiosoft/caddy`、`nineseconds/mtg`、`tindy2013/subconverter`是否都己经启动了。    
+也可以利用`grep`过滤
 ```sh
 docker container ls -a | grep "caddy"
 ```
