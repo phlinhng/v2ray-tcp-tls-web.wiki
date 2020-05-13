@@ -27,6 +27,7 @@ DigitalOcean, Linode, Vultr 这三家己经被广大人民群众玩坏了，是�
 ### 2. 购买域名
 + 付费域名
   + [Namecheap](https://www.namecheap.com/)
+  + [Namesilo](https://www.namesilo.com/)
   + [Godaddy](https://www.godaddy.com/)
   + [Google Domains](https://domains.google/)
   + 不要购买国内域名提供商的域名，你懂的。
