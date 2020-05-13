@@ -17,7 +17,7 @@ bash <(curl -sL https://raw.githubusercontent.com/phlinhng/v2ray-tcp-tls-web/mas
 
 ## 公告
 ### 2020-05-14
-将VPS工具内的加速脚本换成[@ylx2016](https://github.com/ylx2016)维护的新版本[@ylx2016/Linux-NetSpeed](https://github.com/ylx2016/Linux-NetSpeed)，新版加速脚本可以一键安装bbr/bbr2/bbrplus/锐速/xanmod内核并开启优化加速。根据[测试](https://roov.org/2020/03/bbr-bbrplus-bbr2/)，原版BBR在5.x内核上的表现大幅贏过BBRPlus@4.14。系统为Ubuntu 18.04和4.15内核的可以亦可参考[此教程](./Ubuntu-18.04升级内核至5.3并开启新版BBR)，不靠脚本手动开启原版BBR。
+将VPS工具内的加速脚本换成[@ylx2016](https://github.com/ylx2016)维护的新版本[@ylx2016/Linux-NetSpeed](https://github.com/ylx2016/Linux-NetSpeed)，新版加速脚本可以一键安装bbr/bbr2/bbrplus/锐速/xanmod内核并开启优化加速。根据[测试](https://roov.org/2020/03/bbr-bbrplus-bbr2/)，原版BBR在5.x内核上的表现大幅贏过BBRPlus@4.14。系统为Ubuntu 18.04的亦可参考[此教程](./Ubuntu-18.04升级内核至5.3并开启新版BBR)，不靠脚本手动开启原版BBR。
 ### 2020-05-13
 v1.0.4发布，解决设置电报代理或订阅API后mtg/caddy/subconverter不会自动重启的问题。
 ### 2020-05-12
