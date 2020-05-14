@@ -77,5 +77,5 @@ v2script
 4) **性能测试**: 使用[@LemonBench/LemonBench](https://github.com/LemonBench/LemonBench)提供的测试脚本进行性能测试，感谢测速脚本作者。
 
 ## 特别感谢
-v2Fly官方电报群、v2Fly官方电报水群、其他在README页面提到的个人或团体 与 愿意使用这个脚本的你们
+v2Fly 官方电报群、v2Fly 官方电报水群、其他在 README 页面提到的个人或团体 与 愿意使用这个脚本的你们
 
