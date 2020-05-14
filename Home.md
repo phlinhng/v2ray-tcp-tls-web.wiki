@@ -4,11 +4,11 @@ bash <(curl -sL https://raw.githubusercontent.com/phlinhng/v2ray-tcp-tls-web/mas
 ```
 ## 特色
 + **全网第一个 TCP+TLS+Web 一键脚本**
-+ **默认采用**[**Domain Socket**](https://guide.v2fly.org/advanced/tcp_tls_shunt_proxy.html#domain-socket)
++ **默认采用 **[**Domain Socket**](https://guide.v2fly.org/advanced/tcp_tls_shunt_proxy.html#domain-socket)
   + 是的，这是一个 v2Ray TCP TLS Web DS 一键脚本
 + **设置**[**电报代理**](./电报代理)
 + **生成全客户端订阅链接**
-+ **集成常用VPS指令**: 开启swap、安装TCP加速内核、测速脚本、卸载阿里云盾
++ **集成常用 VPS 指令**: 开启 swap、安装 TCP 加速内核、测速脚本、卸载阿里云盾
 
 ## 支持系统
 + Debian 9+
@@ -37,7 +37,7 @@ docker run -d --restart=always -p 127.0.0.1:25500:25500 -v /usr/local/etc/v2scri
 新版本开发中，预计5/12上线。会将nginx换成caddy v1，并增加一键卸载阿里云盾、设置电报代理、支持其他客户端的订阅链接等功能。
 
 ## 教程
-[v2Ray-TCP-TLS-WEB一键脚本-指南](./v2Ray-TCP-TLS-WEB一键脚本-指南)
+[v2Ray-TCP-TLS-WEB一键脚本-指南](./v2Ray-TCP-TLS-WEB-一键脚本-指南)
 
 ## 电报交流群
 https://t.me/v2rayAgent
