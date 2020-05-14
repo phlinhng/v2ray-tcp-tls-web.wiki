@@ -68,10 +68,10 @@ v2script
 7) **VPS工具**: 进入VPS工具箱
 ### v2sub
 1) **生成订阅**: 生成 v2rayN 格式的订阅链接，托管在 v2Ray 自身 VPS 的网站上，您的节点不会被偷
-2) **更新订阅**: 修改现有订阅链接的名称，也适用于手动修改`/etc/v2ray/config.json`后更新订阅(只支持读取本脚本所建立的预设格式)
-3) **显示订阅**: 显示订阅连接 (生成全平台订阅连接需要安装API，若未安装会询问是否要安装API)
+2) **更新订阅**: 修改现有订阅链接的名称，也适用于手动修改 `/etc/v2ray/config.json `后更新订阅 (只支持读取本脚本所建立的预设格式)
+3) **显示订阅**: 显示订阅连接 (生成全平台订阅连接需要安装 API，若未安装会询问是否要安装 API)
 ### VPS工具箱
-1) **安装加速**: 安装[@chiakge/Linux-NetSpeed](https://github.com/chiakge/Linux-NetSpeed)提供的四合一加速脚本，感谢加速脚本作者。
+1) **安装加速**: 安装 [@chiakge/Linux-NetSpeed](https://github.com/chiakge/Linux-NetSpeed) 提供的四合一加速脚本，感谢加速脚本作者。
 2) **设置Swap**: 在预设没有开启 swap 的 VPS 上开启 swap，对增加谷歌云稳定性与让谷歌云不再提示升配置有奇效
 3) **卸载阿里云盾**: 卸载阿里云安骑士相关组件，仅在阿里云VPS上有效
 4) **性能测试**: 使用[@LemonBench/LemonBench](https://github.com/LemonBench/LemonBench)提供的测试脚本进行性能测试，感谢测速脚本作者。
