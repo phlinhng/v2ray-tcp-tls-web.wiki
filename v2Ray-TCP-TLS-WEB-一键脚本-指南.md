@@ -1,29 +1,29 @@
-要使用这个脚本，你需要一点基本的Linux操作技能、了解怎么购买VPS和域名并设置DNS解析，最重要的是拥有不怕折騰的心和自己动手解决问题的想法。相信能找到这个脚本的人应该不需要看教程也知道怎么用了，然而Project V 项目惠我良多，遂作此教程帮助后来者，希望能帮助更多人看到完整的世界。
+要使用这个脚本，你需要一点基本的 Linux 操作技能、了解怎么购买 VPS 和域名并设置 DNS 解析，最重要的是拥有不怕折騰的心和自己动手解决问题的想法。相信能找到这个脚本的人应该不需要看教程也知道怎么用了，然而 Project V 项目惠我良多，遂作此教程帮助后来者，希望能帮助更多人看到完整的世界。
 
 ## 前置准备
-### 1. 购买VPS
-想要建自己的梯子，购买一个线路好的VPS是必要的。以下是几个目前(2020)状况不错的推荐线路与有卖该线路商家，供参考。列出的商家只代表他们有卖该产品，不做任何推荐。
+### 1. 购买 VPS
+想要建自己的梯子，购买一个线路好的VPS是必要的。以下是几个目前 (2020) 状况不错的推荐线路与有卖该线路商家，供参考。列出的商家只代表他们有卖该产品，不做任何推荐。
 #### 三网友好
-+ **美西洛杉矶CN2 GIA**: Gigsgigscloud, Bandwagonhost, Hostdare, Dmit.io, HKServersolution
-+ **美西圣何塞CN2 GIA**: Kuaichedao, Tripodcloud, hostyun
-+ **俄罗斯伯力CN2 GIA**: Rfchost, Gcore, OLVPS
-+ **日本东京都CN2 GIA**: Gigsgigscloud
++ **美西洛杉矶 CN2 GIA**: Gigsgigscloud, Bandwagonhost, Hostdare, Dmit.io, HKServersolution
++ **美西圣何塞 CN2 GIA**: Kuaichedao, Tripodcloud, hostyun
++ **俄罗斯伯力 CN2 GIA**: Rfchost, Gcore, OLVPS
++ **日本东京都 CN2 GIA**: Gigsgigscloud
 #### 联通友好
 联通只要是条线路都跑得起来，日本机房表现优秀，相较于电信和移动多了一些选择。
-+ **日本IIJ**: OneVPS
-+ **日本Softbank**: Gigsgigscloud
++ **日本 IIJ**: OneVPS
++ **日本 Softbank**: Gigsgigscloud
 + 谷歌云东京机房、谷歌云大阪机房
 #### 移动友好
-移动以线路香港和台湾机房表现最好。但是移动奇葩在于是别家的好线路他家绕路，他家的好线路别家绕路，所以移动最好选移动友好机房或三网CN2 GIA。
-+ **香港方向**: Gigsgiscloud (HK-Global系列足矣), Kuaichedao, HKServersolution, Bandwagonhost, Dmit.io
+移动以线路香港和台湾机房表现最好。但是移动奇葩在于是别家的好线路他家绕路，他家的好线路别家绕路，所以移动最好选移动友好机房或三网 CN2 GIA。
++ **香港方向**: Gigsgiscloud ( HK-Global 系列足矣), Kuaichedao, HKServersolution, Bandwagonhost, Dmit.io
 + **台湾方向**: Kuaichedao
 + 谷歌云香港机房 (谷歌云台湾机房绕香港，不推荐)   
  
-ps. 移动和香港PCCW有说不清道不明的py交易关系
+ps. 移动和香港 PCCW 有说不清道不明的 py 交易关系
 #### 灵车三巨头
 Cloudcone, Pacifirack, RackNerd 这三家都属价格低廉、超售严重且使用体验非常差勁的商家，虽然便宜但是买了等于把钱丢水沟，俗称灵车。~~很适合建公益节点给朋友用~~
 #### 被玩坏三巨头
-DigitalOcean, Linode, Vultr 这三家己经被广大人民群众玩坏了，是功夫王(GFW)重点关注清单，基本上很难开出能用的IP。
+DigitalOcean, Linode, Vultr 这三家己经被广大人民群众玩坏了，是功夫王 (GFW) 重点关注清单，基本上很难开出能用的 IP。
 ### 2. 购买域名
 + 付费域名
   + [Namecheap](https://www.namecheap.com/)
@@ -32,15 +32,15 @@ DigitalOcean, Linode, Vultr 这三家己经被广大人民群众玩坏了，是�
   + [Google Domains](https://domains.google/)
   + 不要购买国内域名提供商的域名，你懂的。
 + 免费域名
-  + [Freenom免费域名](https://www.freenom.com/) 一次免费12个月，可以无限续期。需要全程挂美国IP全局梯子注冊，建议用手机操作。
+  + [Freenom免费域名](https://www.freenom.com/) 一次免费12个月，可以无限续期。需要全程挂美国 IP 全局梯子注冊，建议用手机操作。
   + [NCTU.ME domain](https://nctu.me/) 台湾交通大学提供的永久免费域名服务，注冊需要台湾身份证号码(输入号码验证即可)或交大学生身份
 ### 3. 设置解析
-买完域名后，需要添加A纪录解析到VPS的IP，具体操作请搜索【DNS A纪录 教程】。
-#### DNS服务推荐
-因为TCP+TLS没办法套CDN，所以用域名服务商提供的DNS就好。如果要追求解析速度和稳定性可以将域名绑定到第三方DNS服务
-+ [Cloudflare](https://www.cloudflare.com/): 即使不开CDN，Cloudflare依然可以作为一个优秀的DNS托管商，记得不要开启Proxied。
-+ [DNSPod国际版](https://www.dnspod.com/): 注冊需要挂代理+英文浏览器语言，只要提供邮箱即可。无论解析生效和查询速度皆比Freenom的预设DNS快很多，强烈推荐给用Freenom域名的人。
-+ [DNSLA](https://www.dns.la/), [DNSDun](https://www.dnsdun.com/): 国内的免费智能DNS托管，注冊不用实名认证，绑定到国外主机不需要备案。
+买完域名后，需要添加 A 纪录解析到 VPS 的 IP，具体操作请搜索【DNS A纪录 教程】。
+#### DNS 服务推荐
+因为 TCP+TLS 没办法套 CDN，所以用域名服务商提供的 DNS 就好。如果要追求解析速度和稳定性可以将域名绑定到第三方 DNS 服务
++ [Cloudflare](https://www.cloudflare.com/): 即使不开 CDN，Cloudflare 依然可以作为一个优秀的 DNS 托管商，记得不要开启 Proxied。
++ [DNSPod国际版](https://www.dnspod.com/): 注冊需要挂代理+英文浏览器语言，只要提供邮箱即可。无论解析生效和查询速度皆比 Freenom 的预设 DNS 快很多，强烈推荐给用 Freenom 域名的人。
++ [DNSLA](https://www.dns.la/), [DNSDun](https://www.dnsdun.com/): 国内的免费智能 DNS 托管，注冊不用实名认证，绑定到国外主机不需要备案。
 
 ## [安装 TCP+TLS+WEB 新三件套](./安装-TCP-TLS-WEB-新三件套)
 设置好域名解析后，就可以开始进行 TCP+TLS+WEB 新三件套的安装。    
