@@ -42,9 +42,9 @@ DigitalOcean, Linode, Vultr 这三家己经被广大人民群众玩坏了，是�
 + [DNSPod国际版](https://www.dnspod.com/): 注冊需要挂代理+英文浏览器语言，只要提供邮箱即可。无论解析生效和查询速度皆比Freenom的预设DNS快很多，强烈推荐给用Freenom域名的人。
 + [DNSLA](https://www.dns.la/), [DNSDun](https://www.dnsdun.com/): 国内的免费智能DNS托管，注冊不用实名认证，绑定到国外主机不需要备案。
 
-## [安装TCP+TLS+WEB新三件套](./安装TCP-TLS-WEB新三件套)
-设置好域名解析后，就可以开始进行TCP+TLS+WEB新三件套的安装。    
-先安装curl
+## [安装 TCP+TLS+WEB 新三件套](./安装-TCP-TLS-WEB-新三件套)
+设置好域名解析后，就可以开始进行 TCP+TLS+WEB 新三件套的安装。    
+先安装 curl
 ```
 sudo apt-get install curl -y -qq
 ```
@@ -52,7 +52,7 @@ sudo apt-get install curl -y -qq
 ```
 bash <(curl -sL https://raw.githubusercontent.com/phlinhng/v2ray-tcp-tls-web/beta/install.sh) && v2script
 ```
-之后只需要输入`v2script`就可以再次呼叫脚本
+之后只需要输入 `v2script` 就可以再次呼叫脚本
 ```
 v2script
 ```
