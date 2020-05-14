@@ -37,7 +37,7 @@ docker run -d --restart=always -p 127.0.0.1:25500:25500 -v /usr/local/etc/v2scri
 新版本开发中，预计 5/12 上线。会将 nginx 换成 caddy v1，并增加一键卸载阿里云盾、设置电报代理、支持其他客户端的订阅链接等功能。
 
 ## 教程
-[v2Ray-TCP-TLS-WEB一键脚本-指南](./v2Ray-TCP-TLS-WEB-一键脚本-指南)
+[v2Ray TCP+TLS+WEB 一键脚本 指南](./v2Ray-TCP-TLS-WEB-一键脚本-指南)
 
 ## 电报交流群
 https://t.me/v2rayAgent
