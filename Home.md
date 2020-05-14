@@ -12,18 +12,18 @@ bash <(curl -sL https://raw.githubusercontent.com/phlinhng/v2ray-tcp-tls-web/mas
 
 ## 支持系统
 + Debian 9+
-+ Ubuntu 16.04+ (20.04目前不支持)
++ Ubuntu 16.04+ ( 20.04 目前不支持)
 + 推荐使用 Ubuntu 18.04
 
 ## 公告
 ### 2020-05-15
-v1.0.6版本，优化侦测docker掉链子的逻辑，加速安装流程。若此版本的caddy/mtg/subconverter启动不了，请告诉我。
+v1.0.6版本，优化侦测 docker 掉链子的逻辑，加速安装流程。若此版本的 caddy/mtg/subconverter 启动不了，请告诉我。
 ### 2020-05-14
-将VPS工具内的加速脚本换成[@ylx2016](https://github.com/ylx2016)维护的新版本[@ylx2016/Linux-NetSpeed](https://github.com/ylx2016/Linux-NetSpeed)，新版加速脚本可以一键安装bbr/bbr2/bbrplus/锐速/xanmod内核并开启优化加速。系统为Ubuntu 18.04的亦可参考[此教程](./Ubuntu-18.04-升级内核至-5.3-并开启新版-BBR)，不靠脚本手动开启原版BBR。根据[测试](https://roov.org/2020/03/bbr-bbrplus-bbr2/)，新版BBR在5.x内核上的表现大幅贏过BBRPlus@4.14。
+将VPS工具内的加速脚本换成 [@ylx2016](https://github.com/ylx2016) 维护的新版本 [@ylx2016/Linux-NetSpeed](https://github.com/ylx2016/Linux-NetSpeed)，新版加速脚本可以一键安装 bbr/bbr2/bbrplus/锐速/xanmod 内核并开启优化加速。系统为 Ubuntu 18.04 的亦可参考[此教程](./Ubuntu-18.04-升级内核至-5.3-并开启新版-BBR)，不靠脚本手动开启原版 BBR。根据[测试](https://roov.org/2020/03/bbr-bbrplus-bbr2/)，新版 BBR 在 5.x 内核上的表现大幅贏过 BBRPlus@4.14。
 ### 2020-05-13
-v1.0.4发布，解决设置电报代理或订阅API后mtg/caddy/subconverter不会自动重启的问题。
+v1.0.4 发布，解决设置电报代理或订阅 API 后 mtg/caddy/subconverter 不会自动重启的问题。
 ### 2020-05-12
-v1.0.2发布，修复API产生的配置文件内链接错误的bug。安装v1.0版本的可以用以下指令手动修复
+v1.0.2 发布，修复 API 产生的配置文件内链接错误的 bug。安装 v1.0 版本的可以用以下指令手动修复
 ```
 wget -q https://raw.githubusercontent.com/phlinhng/v2ray-tcp-tls-web/master/config/pref.ini -O /tmp/pref.ini
 sed -i "s/FAKECONFIGPREFIX/https:\/\/$(jq --raw-output '.sub.api.tlsHeader' '/usr/local/etc/v2script/config.json' | tr -d '\n')/g" /tmp/pref.ini
@@ -32,9 +32,9 @@ docker rm $(docker stop $(docker ps -q --filter ancestor=tindy2013/subconverter)
 docker run -d --restart=always -p 127.0.0.1:25500:25500 -v /usr/local/etc/v2script/pref.ini:/base/pref.ini tindy2013/subconverter:latest
 ```
 ### 2020-05-11
-新版本己发布，版本号v1.0。不兼容v0.x版本，建议使用旧版本的用户重装系统后再安装新版。
+新版本己发布，版本号 v1.0。不兼容 v0.x 版本，建议使用旧版本的用户重装系统后再安装新版。
 ### 2020-05-06
-新版本开发中，预计5/12上线。会将nginx换成caddy v1，并增加一键卸载阿里云盾、设置电报代理、支持其他客户端的订阅链接等功能。
+新版本开发中，预计 5/12 上线。会将 nginx 换成 caddy v1，并增加一键卸载阿里云盾、设置电报代理、支持其他客户端的订阅链接等功能。
 
 ## 教程
 [v2Ray-TCP-TLS-WEB一键脚本-指南](./v2Ray-TCP-TLS-WEB-一键脚本-指南)
@@ -42,9 +42,9 @@ docker run -d --restart=always -p 127.0.0.1:25500:25500 -v /usr/local/etc/v2scri
 ## 电报交流群
 https://t.me/v2rayAgent
 
-## 公益电报代理 (使用方法: 复制链接到任意TG对话框中然后点击)
+## 公益电报代理 (使用方法: 复制链接到任意 TG 对话框中然后点击)
 + tg://proxy?server=open.appleid.nctu.me&port=443&secret=eeb3fe3d16e7083b7e0e101938ba3088d570332e6d757369632e3132362e6e6574
 + tg://proxy?server=23.106.143.214&port=8443&secret=eef228c13a2f9f3638561363d1c827f2107777772e62616964752e636f6d
 
-ps1. 公益电报代理使用大陆域名作为伪装header，在代理软件中被判断为直连是正常现象    
-ps2. 公益电报代理係灵车vps改装而成，随时可能因作者不想续费或IP被牆而失效，能用就用，不能用就算了
+ps1. 公益电报代理使用大陆域名作为伪装 sni，在代理软件中被判断为直连是正常现象    
+ps2. 公益电报代理係灵车 vps 改装而成，随时可能因作者不想续费或IP被牆而失效，能用就用，不能用就算了
