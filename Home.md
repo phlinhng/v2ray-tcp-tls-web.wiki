@@ -17,7 +17,7 @@ bash <(curl -sL https://raw.githubusercontent.com/phlinhng/v2ray-tcp-tls-web/mas
 
 ## 公告
 ### 2020-05-15
-v1.0.6版本，优化侦测 docker 掉链子的逻辑，加速安装流程。若此版本的 caddy/mtg/subconverter 启动不了，请告诉我。
+v1.0.6 版本，优化侦测 docker 掉链子的逻辑，加速安装流程。若此版本的 caddy/mtg/subconverter 启动不了，请告诉我。
 ### 2020-05-14
 将VPS工具内的加速脚本换成 [@ylx2016](https://github.com/ylx2016) 维护的新版本 [@ylx2016/Linux-NetSpeed](https://github.com/ylx2016/Linux-NetSpeed)，新版加速脚本可以一键安装 bbr/bbr2/bbrplus/锐速/xanmod 内核并开启优化加速。系统为 Ubuntu 18.04 的亦可参考[此教程](./Ubuntu-18.04-升级内核至-5.3-并开启新版-BBR)，不靠脚本手动开启原版 BBR。根据[测试](https://roov.org/2020/03/bbr-bbrplus-bbr2/)，新版 BBR 在 5.x 内核上的表现大幅贏过 BBRPlus@4.14。
 ### 2020-05-13
