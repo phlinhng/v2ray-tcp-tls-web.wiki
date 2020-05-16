@@ -6,4 +6,4 @@
 + **v2Ray 错误退出**    
 解决方法：domainsokcet 建立失败导致，运行 `systemctl restart tls-shunt-prxoy && sleep 10s && systemctl restart v2ray` 手动重启服务即可。一般发生在换内核或重开机后，之后只要不乱动机子或机房不停电基本上不会出错。
 + **产生的订阅链接 security 设置为 auto 而不是 none**    
-v2RayN 的 vmess 格式没办法设定 security，一律默认为 auto。([source](https://github.com/2dust/v2rayN/issues/672)) 想用 `security=none` 必须手动在客户端中指定。
+v2RayN 的 vmess 格式没办法设定 security，一律默认为 auto。([ref](https://github.com/2dust/v2rayN/issues/672)) 想用 `security=none` 必须手动在客户端中指定。
