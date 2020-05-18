@@ -16,6 +16,9 @@ bash <(curl -sL https://raw.githubusercontent.com/phlinhng/v2ray-tcp-tls-web/mas
 + 推荐使用 Ubuntu 18.04
 
 ## 公告
+### 2020-05-16
+1. v1.0.7 发布，修复使用非 root 用户安装时遇到的权限问题。
+2. wiki 增加[端口转发](./端口转发)的说明。
 ### 2020-05-15
 v1.0.6 版本，优化侦测 docker 掉链子的逻辑，加速安装流程。
 ### 2020-05-14
