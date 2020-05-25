@@ -2,6 +2,7 @@
 ```
 bash <(curl -sL https://raw.githubusercontent.com/phlinhng/v2ray-tcp-tls-web/master/install.sh) && v2script
 ```
+內存低於 512M 的机器可以使用不含其余部件的[精简版](./精简版)
 ## 特色
 + **全网第一个 TCP+TLS+Web 一键脚本**
 + **默认采用** [**Domain Socket**](https://guide.v2fly.org/advanced/tcp_tls_shunt_proxy.html#domain-socket)
