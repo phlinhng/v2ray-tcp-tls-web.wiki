@@ -54,7 +54,7 @@ sudo apt-get install curl -y -qq
 ```
 安装并執行脚本
 ```
-bash <(curl -sL https://raw.githubusercontent.com/phlinhng/v2ray-tcp-tls-web/beta/install.sh) && v2script
+bash <(curl -sL https://raw.githubusercontent.com/phlinhng/v2ray-tcp-tls-web/master/install.sh) && v2script
 ```
 之后只需要输入 `v2script` 就可以再次呼叫脚本
 ```
