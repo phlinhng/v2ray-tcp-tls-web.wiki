@@ -4,19 +4,13 @@
 ```sh
 docker ps -a
 ```
-检查`abiosoft/caddy`、`nineseconds/mtg`、`tindy2013/subconverter`是否都己经启动了。    
+检查`nineseconds/mtg`、`tindy2013/subconverter`是否都己经启动了。    
 也可以利用`grep`过滤
 ```sh
-docker ps -a | grep "caddy"
+docker ps -a | grep "mtg"
 ```
 出现结果代表container运行中。
 
-## 重启Caddy
-```sh
-docker rm $(docker stop $(docker ps -q --filter ancestor=abiosoft/caddy) 2>/dev/null) 2>/dev/null ; \
-docker run -d --restart=always -v /usr/local/etc/Caddyfile:/etc/Caddyfile -v $HOME/.caddy:/root/.caddy -p 80:80 abiosoft/caddy
-```
-caddy没有重启只会影响伪装站(在地址栏输入域名自动跳转https)，不会影响v2Ray使用。
 ## 重启电报代理
 ```sh
 docker rm $(docker stop $(docker ps -q --filter ancestor=nineseconds/mtg) 2>/dev/null) 2>/dev/null ; \
