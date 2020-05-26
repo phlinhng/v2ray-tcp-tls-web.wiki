@@ -29,7 +29,7 @@ bash <(curl -sL https://raw.githubusercontent.com/phlinhng/v2ray-tcp-tls-web/mas
 ```
 3. 使用 v1.0.8 脚本重新安装三件套时，会自动卸载旧版本的 docker caddy，不过不会卸载 docker 本身。不想继续用 docker 可以手动关闭 docker 服务 (`systemctl stop docker && systemctl disable docker`) 或重装系统。 
 4. 电报代理与订阅 API 依赖于 docker，若您设置了其中一项，请勿停用 docker 服务。
-# `## 2020-05-25
+### 2020-05-25
 1. 修复伪装站有时候连不上的问题
 2. 增加[精简版](./精简版)供有需要的人使用
 3. 根据回报，使用加速脚本安装的 5.5 内核有时会遇到断流，可用 BBRPlus 代替
