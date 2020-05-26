@@ -23,7 +23,7 @@ bash <(curl -sL https://raw.githubusercontent.com/phlinhng/v2ray-tcp-tls-web/mas
 + 重新安装三件套时不再覆盖现有 V2Ray 配置文件
 + 增加`更新 TLS分流器`的选项
 + 增加 Oldking 的测速脚本
-2. 有些人问要怎么更新脚本。只要运行一次 `install.sh` 即可
+2. 有些人问要怎么更新脚本。只要再运行一次 `install.sh` 即可
 ```
 bash <(curl -sL https://raw.githubusercontent.com/phlinhng/v2ray-tcp-tls-web/master/install.sh)
 ```
