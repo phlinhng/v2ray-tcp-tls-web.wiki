@@ -7,7 +7,7 @@ bash <(curl -sL https://raw.githubusercontent.com/phlinhng/v2ray-tcp-tls-web/mas
 + **全网第一个 TCP+TLS+Web 一键脚本**
 + **默认采用** [**Domain Socket**](https://guide.v2fly.org/advanced/tcp_tls_shunt_proxy.html#domain-socket)
   + 是的，这是一个 v2Ray TCP TLS Web DS 一键脚本
-+ **支持与 CDN 共存**
++ **支持与 WSS+CDN 共存**
 + **设置**[**电报代理**](./电报代理)
 + **生成全客户端订阅链接**
 + **集成常用 VPS 指令**: 开启 swap、安装 TCP 加速内核、测速脚本、卸载阿里云盾
