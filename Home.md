@@ -7,6 +7,7 @@ bash <(curl -sL https://raw.githubusercontent.com/phlinhng/v2ray-tcp-tls-web/mas
 + **全网第一个 TCP+TLS+Web 一键脚本**
 + **默认采用** [**Domain Socket**](https://guide.v2fly.org/advanced/tcp_tls_shunt_proxy.html#domain-socket)
   + 是的，这是一个 v2Ray TCP TLS Web DS 一键脚本
++ **支持与 CDN 共存**
 + **设置**[**电报代理**](./电报代理)
 + **生成全客户端订阅链接**
 + **集成常用 VPS 指令**: 开启 swap、安装 TCP 加速内核、测速脚本、卸载阿里云盾
@@ -17,6 +18,15 @@ bash <(curl -sL https://raw.githubusercontent.com/phlinhng/v2ray-tcp-tls-web/mas
 + 推荐使用 Ubuntu 18.04
 
 ## 公告
+### 2020-05-27
+1. v1.1.0 发布，现在可以开启 CDN 了。
+2. CDN 注意事项
++ 要使用 CDN，需要将子域名托管在 Cloudlfare 上并将开关设置为 "DNS Only" ( 也就是**不用**点亮云朵 )
++ 再次强调，不要点亮云朵
++ 设置 CDN 后，可以用两种方式连接: TCP+TLS, WSS+TLS。订阅链接会显示两个节点    
+![](https://raw.githubusercontent.com/phlinhng/v2ray-tcp-tls-web/master/image/IMG_8059.jpg)
++ 这个 CDN 是 WS+TLS+CDN，所以速度和表现均和 WS+TLS+CDN 相同
+3. 由于此版本更新了配置文件格式，老版本的用户升级后请运行 `管理订阅 -> 生成/更新订阅` 写入新的配置，否则`显示 vmess 链接`会显示null。
 ### 2020-05-26
 1. v1.0.8 发布
 + Caddy 改为单独运行，不再依赖 docker 以增加伪装站稳定性与減少内存占用
