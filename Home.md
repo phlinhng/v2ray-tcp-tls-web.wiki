@@ -25,7 +25,7 @@ bash <(curl -sL https://raw.githubusercontent.com/phlinhng/v2ray-tcp-tls-web/mas
 + 再次强调，**不要点亮云朵**
 + 设置 CDN 后，可以用两种方式连接: TCP+TLS, WSS+TLS。订阅链接会显示两个节点    
 ![](https://raw.githubusercontent.com/phlinhng/v2ray-tcp-tls-web/master/image/IMG_8059.jpg)
-+ 这个 CDN 是 WS+TLS+CDN，所以速度和表现均和 WS+TLS+CDN 相同
++ 这个 CDN 是 WS+TLS+CDN，所以速度和表现均与 WS+TLS+CDN 相同
 3. 由于此版本更新了配置文件格式，老版本的用户升级后请运行 `管理订阅 -> 生成/更新订阅` 写入新的配置，否则`显示 vmess 链接`会显示null。
 ### 2020-05-26
 1. v1.0.8 发布
