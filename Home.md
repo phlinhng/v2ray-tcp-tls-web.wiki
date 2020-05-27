@@ -22,7 +22,7 @@ bash <(curl -sL https://raw.githubusercontent.com/phlinhng/v2ray-tcp-tls-web/mas
 1. v1.1.0 发布，现在可以开启 CDN 了。
 2. CDN 注意事项
 + 要使用 CDN，需要将子域名托管在 Cloudlfare 上并将开关设置为 "DNS Only" ( 也就是**不用**点亮云朵 )
-+ 再次强调，不要点亮云朵
++ 再次强调，**不要点亮云朵**
 + 设置 CDN 后，可以用两种方式连接: TCP+TLS, WSS+TLS。订阅链接会显示两个节点    
 ![](https://raw.githubusercontent.com/phlinhng/v2ray-tcp-tls-web/master/image/IMG_8059.jpg)
 + 这个 CDN 是 WS+TLS+CDN，所以速度和表现均和 WS+TLS+CDN 相同
