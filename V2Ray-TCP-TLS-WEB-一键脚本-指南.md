@@ -64,12 +64,14 @@ v2script
 ## 功能简介
 ### v2script
 1) **安装TCP+TLS+WEB**: 就是安装，如果域名解析打错或是想要修改可以執行此行重新生成配置。
-2) **更新v2Ray-core**: 使用v2Ray官方脚本更新v2Ray-core二进制文件
-3) **卸载TCP+TLS+WEB**: 完全卸载v2Ray-core, tls-shunt-prxoy, docker containers并删除所有依赖与配置文件。
-4) **显示vmess链接**: 显示v2rayN格式的vmess链接，适用v2RayNG, Shadowrocket, Pharos Pro
-5) **订阅管理**: 进入订阅管理工具
-6) **设置电报代理**: 设置电报代理
-7) **VPS工具**: 进入VPS工具箱
+2) **显示vmess链接**: 显示 v2rayN 格式的 vmess 链接，适用 v2RayNG, Shadowrocket, Pharos Pro
+3) **订阅管理**: 进入订阅管理工具
+4) **设置CDN**: 开启 Cloudflare CDN
+5) **设置电报代理**: 设置电报代理
+6) **VPS工具**: 进入 VPS 工具箱
+7) **更新v2Ray-core**: 使用v2Ray官方脚本更新 v2Ray-core 二进制文件
+8) **更新tls-shunt-proxy**: 更新 tls-shunt-proxy 二进制文件
+9) **卸载TCP+TLS+WEB**: 完全卸载 v2Ray-core, tls-shunt-prxoy, docker containers 并删除所有依赖与配置文件。
 ### v2sub
 1) **生成订阅**: 生成 v2rayN 格式的订阅链接，托管在 v2Ray 自身 VPS 的网站上，您的节点不会被偷
 2) **更新订阅**: 修改现有订阅链接的名称，也适用于手动修改 `/etc/v2ray/config.json `后更新订阅 (只支持读取本脚本所建立的预设格式)
