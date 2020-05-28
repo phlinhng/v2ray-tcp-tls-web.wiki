@@ -23,7 +23,7 @@ bash <(curl -sL https://raw.githubusercontent.com/phlinhng/v2ray-tcp-tls-web/mas
 https://t.me/v2rayAgent
 
 ## 公益电报代理 (使用方法: 复制链接到任意 TG 对话框中然后点击)
-+ tg://proxy?server=open.appleid.nctu.me&port=443&secret=ee7ac4c0e9655dd95e2ec34776b2a1483d61706d312e6d757369632e3136332e636f6d
++ tg://proxy?server=open.appleid.nctu.me&port=443&secret=eea62f20b262cb8c9bf5b9ff88bd7fb03a6d74746576652e626561636f6e2e71712e636f6d
 + tg://proxy?server=23.106.143.214&port=8443&secret=eef228c13a2f9f3638561363d1c827f2107777772e62616964752e636f6d
 
 ps1. 公益电报代理使用大陆域名作为伪装 sni，在代理软件中被判断为直连是正常现象    
