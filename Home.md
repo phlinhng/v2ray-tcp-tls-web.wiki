@@ -19,9 +19,6 @@ bash <(curl -sL https://raw.githubusercontent.com/phlinhng/v2ray-tcp-tls-web/mas
 + Ubuntu 16.04+
 + 推荐使用 Ubuntu 18.04
 
-## 教程
-[v2Ray TCP+TLS+WEB 一键脚本 指南](./v2Ray-TCP-TLS-WEB-一键脚本-指南)
-
 ## 电报交流群
 https://t.me/v2rayAgent
 
