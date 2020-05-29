@@ -1,4 +1,4 @@
-## V2Ray TCP+TLS+Web 一键脚本
+## V2Ray TCP+TLS+Web , V2Ray WSS+CDN , Trojan-go 三合一脚本
 ```
 bash <(curl -sL https://raw.githubusercontent.com/phlinhng/v2ray-tcp-tls-web/master/install.sh) && v2script
 ```
@@ -6,7 +6,7 @@ bash <(curl -sL https://raw.githubusercontent.com/phlinhng/v2ray-tcp-tls-web/mas
 ## 特色
 + **全网第一个 TCP+TLS+Web 一键脚本**
 + **默认采用** [**Domain Socket**](https://guide.v2fly.org/advanced/tcp_tls_shunt_proxy.html#domain-socket)
-  + 是的，这是一个 v2Ray TCP TLS Web DS 一键脚本
+  + 是的，这是一个 V2Ray TCP TLS Web DS 一键脚本
 + **支持的配置 ( 可共存 )**
   + TCP+TLS+Web
   + WS+TLS+Web+CDN
