@@ -13,7 +13,8 @@ bash <(curl -sL https://raw.githubusercontent.com/phlinhng/v2ray-tcp-tls-web/mas
 + **自动更新 TLS 证书**
 + **设置**[**电报代理**](./电报代理)
 + **生成全客户端订阅链接**
-+ **集成常用 VPS 指令**: 开启 swap、安装 TCP 加速内核、测速脚本、卸载阿里云盾
++ **集成常用 VPS 指令**
+   + 开启 swap、安装 TCP 加速内核、测速脚本、卸载阿里云盾
 
 ## 支持系统
 + Debian 9+
