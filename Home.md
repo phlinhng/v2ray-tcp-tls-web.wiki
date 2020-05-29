@@ -8,8 +8,8 @@ bash <(curl -sL https://raw.githubusercontent.com/phlinhng/v2ray-tcp-tls-web/mas
 + **默认采用** [**Domain Socket**](https://guide.v2fly.org/advanced/tcp_tls_shunt_proxy.html#domain-socket)
   + 是的，这是一个 V2Ray TCP TLS Web DS 一键脚本
 + **支持的配置 ( 可共存 )**
-  + TCP+TLS+Web
-  + WS+TLS+Web+CDN
+  + V2Ray TCP+TLS+Web
+  + V2Ray WSS+Web+CDN
   + Trojan-go
 + **自动更新 TLS 证书**
 + **设置**[**电报代理**](./电报代理)
