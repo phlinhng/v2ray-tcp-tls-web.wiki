@@ -4,15 +4,15 @@ bash <(curl -sL https://raw.githubusercontent.com/phlinhng/v2ray-tcp-tls-web/mas
 ```
 內存低於 512M 的机器可以使用不含其余部件的[精简版](./精简版)
 ## 特色
-+ **全网第一个 TCP+TLS+Web 一键脚本**
-+ **默认采用** [**Domain Socket**](https://guide.v2fly.org/advanced/tcp_tls_shunt_proxy.html#domain-socket)
-  + 是的，这是一个 V2Ray TCP TLS Web DS 一键脚本
 + **支持的配置 ( 可共存 )**
-  + V2Ray TCP+TLS+Web
+  + V2Ray TCP+TLS+Web ( 采用 Domainsocket )
   + V2Ray WSS+Web+CDN
   + Trojan-go
++ **默认采用** [**Domain Socket**](https://guide.v2fly.org/advanced/tcp_tls_shunt_proxy.html#domain-socket)
 + **自动更新 TLS 证书**
-+ **设置**[**电报代理**](./电报代理)
++ **自动更新 geoip.dat, geosite.dat**
++ **自动校正 VPS 时间**
++ **设置**[**电报代理**](./电报代理) **( 带 TLS 混淆 )**
 + **生成全客户端订阅链接**
 + **集成常用 VPS 指令**
    + 开启 swap、安装 TCP 加速内核、测速脚本、卸载阿里云盾
