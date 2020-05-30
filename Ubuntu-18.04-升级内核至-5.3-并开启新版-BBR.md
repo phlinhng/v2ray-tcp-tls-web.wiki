@@ -9,7 +9,7 @@ uname -r
 ```
 apt-get install --install-recommends linux-generic-hwe-18.04
 ```
-3. 重启VPS
+3. 重启 VPS
 ```
 reboot
 ```
