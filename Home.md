@@ -22,7 +22,7 @@ bash <(curl -sL https://raw.githubusercontent.com/phlinhng/v2ray-tcp-tls-web/mas
 1. v1.1.2 发布，现在支持 trojan-go 了
 2. 现有用户直接升级脚本就可以安装 trojan-go
 3. V2Ray 和 trojan 是可以共存的，小孩子才做选择 ( 再次感谢神一般的 TLS分流器 )
-4. 之后主页只会发布最新公告，旧的公告会移到[公告](./公告)页面
+4. 之后主页只会发布最新公告，旧的公告移到[公告](./公告)页面
 
 ## 支持系统
 + Debian 9+
