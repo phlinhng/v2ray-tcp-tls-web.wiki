@@ -14,7 +14,7 @@ apt-get install --install-recommends linux-generic-hwe-18.04
 reboot
 ```
 
-## 开启原版BBR
+## 开启原版 BBR
 ```sh
 modprobe tcp_bbr
 echo "tcp_bbr" >> /etc/modules-load.d/modules.conf
