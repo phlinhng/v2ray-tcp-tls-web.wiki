@@ -1,5 +1,5 @@
 ## V2Ray TCP+TLS+Web , V2Ray WSS+CDN , Trojan-go 三合一脚本
-```
+```sh
 bash <(curl -sL https://raw.githubusercontent.com/phlinhng/v2ray-tcp-tls-web/master/install.sh) && v2script
 ```
 內存低於 512M 的机器可以使用不含其余部件的[精简版](./精简版)
