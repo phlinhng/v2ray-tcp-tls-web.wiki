@@ -71,8 +71,8 @@ v2script
 5) **设置电报代理**: 设置电报代理
 6) **VPS 工具**: 进入 VPS 工具箱
 7) **更新 v2Ray-core**: 使用v2Ray官方脚本更新 v2Ray-core 二进制文件
-8) **更新 tls-shunt-proxy**: 更新 tls-shunt-proxy 二进制文件    
-9) **更新 trojan-go**: 更新 trojan-go 二进制文件    
+8) **更新 tls-shunt-proxy**: 更新 tls-shunt-proxy 二进制文件
+9) **更新 trojan-go**: 更新 trojan-go 二进制文件
 10) **卸载脚本**: 完全卸载 v2Ray-core, trojan-go, tls-shunt-prxoy, caddy, docker containers 并删除所有依赖与配置文件。
 ### v2sub
 1) **生成订阅**: 生成 v2rayN 格式的订阅链接，托管在 v2Ray 自身 VPS 的网站上，您的节点不会被偷
