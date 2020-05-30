@@ -42,9 +42,9 @@ DigitalOcean, Linode, Vultr 这三家己经被广大人民群众玩坏了，是�
 买完域名后，需要添加 A 纪录解析到 VPS 的 IP，具体操作请搜索【DNS A纪录 教程】。
 #### DNS 服务推荐
 因为 TCP+TLS 没办法套 CDN，所以用域名服务商提供的 DNS 就好。如果要追求解析速度和稳定性可以将域名绑定到第三方 DNS 服务
-+ [Cloudflare](https://www.cloudflare.com/): 即使不开 CDN，Cloudflare 依然可以作为一个优秀的 DNS 托管商，记得不要开启 Proxied。
-+ [DNSPod国际版](https://www.dnspod.com/): 注冊需要挂代理+英文浏览器语言，只要提供邮箱即可。无论解析生效和查询速度皆比 Freenom 的预设 DNS 快很多，强烈推荐给用 Freenom 域名的人。
-+ [DNSLA](https://www.dns.la/), [DNSDun](https://www.dnsdun.com/): 国内的免费智能 DNS 托管，注冊不用实名认证，绑定到国外主机不需要备案。
++ [Cloudflare](https://www.cloudflare.com/) 即使不开 CDN，Cloudflare 依然可以作为一个优秀的 DNS 托管商，记得不要开启 Proxied。
++ [DNSPod国际版](https://www.dnspod.com/) 注冊需要挂代理+英文浏览器语言，只要提供邮箱即可。无论解析生效和查询速度皆比 Freenom 的预设 DNS 快很多，强烈推荐给用 Freenom 域名的人。
++ [DNSLA](https://www.dns.la/), [DNSDun](https://www.dnsdun.com/) 国内的免费智能 DNS 托管，注冊不用实名认证，绑定到国外主机不需要备案。
 
 ## [安装 TCP+TLS+WEB 新三件套](./安装-TCP-TLS-WEB-新三件套)
 设置好域名解析后，就可以开始进行 TCP+TLS+WEB 新三件套的安装。    
@@ -63,15 +63,17 @@ v2script
 
 ## 功能简介
 ### v2script
-1) **安装TCP+TLS+WEB**: 就是安装，如果域名解析打错或是想要修改可以執行此行重新生成配置。
-2) **显示vmess链接**: 显示 v2rayN 格式的 vmess 链接，适用 v2RayNG, Shadowrocket, Pharos Pro
+0) **安装 V2Ray TCP+TLS+WEB**: 就是安装 V2Ray，如果域名解析打错或是想要修改可以執行此行重新生成配置。    
+1) **安装 Trojan-go**: 安装 trojan-go，可以单独安装也能和 V2Ray 共存。     
+2) **显示 vmess 链接**: 显示 v2rayN 格式的 vmess 链接，适用 v2RayNG, Shadowrocket, Pharos Pro
 3) **订阅管理**: 进入订阅管理工具
-4) **设置CDN**: 开启 Cloudflare CDN
+4) **设置 CDN**: 开启 V2Ray 的 Cloudflare CDN 支持
 5) **设置电报代理**: 设置电报代理
-6) **VPS工具**: 进入 VPS 工具箱
-7) **更新v2Ray-core**: 使用v2Ray官方脚本更新 v2Ray-core 二进制文件
-8) **更新tls-shunt-proxy**: 更新 tls-shunt-proxy 二进制文件
-9) **卸载TCP+TLS+WEB**: 完全卸载 v2Ray-core, tls-shunt-prxoy, docker containers 并删除所有依赖与配置文件。
+6) **VPS 工具**: 进入 VPS 工具箱
+7) **更新 v2Ray-core**: 使用v2Ray官方脚本更新 v2Ray-core 二进制文件
+8) **更新 tls-shunt-proxy**: 更新 tls-shunt-proxy 二进制文件    
+9) **更新 trojan-go**: 更新 trojan-go 二进制文件    
+10) **卸载脚本**: 完全卸载 v2Ray-core, trojan-go, tls-shunt-prxoy, caddy, docker containers 并删除所有依赖与配置文件。
 ### v2sub
 1) **生成订阅**: 生成 v2rayN 格式的订阅链接，托管在 v2Ray 自身 VPS 的网站上，您的节点不会被偷
 2) **更新订阅**: 修改现有订阅链接的名称，也适用于手动修改 `/etc/v2ray/config.json `后更新订阅 (只支持读取本脚本所建立的预设格式)
@@ -80,7 +82,8 @@ v2script
 1) **安装加速**: 安装 [@chiakge/Linux-NetSpeed](https://github.com/chiakge/Linux-NetSpeed) 提供的四合一加速脚本，感谢加速脚本作者。
 2) **设置Swap**: 在预设没有开启 swap 的 VPS 上开启 swap，对增加谷歌云稳定性与让谷歌云不再提示升配置有奇效
 3) **卸载阿里云盾**: 卸载阿里云安骑士相关组件，仅在阿里云VPS上有效
-4) **性能测试**: 使用 [@LemonBench/LemonBench](https://github.com/LemonBench/LemonBench) 提供的测试脚本进行性能测试，感谢测速脚本作者。
+4) **性能测试 (LemonBench)**: 使用 [@LemonBench/LemonBench](https://github.com/LemonBench/LemonBench) 提供的测试脚本进行性能测试，感谢测速脚本作者。    
+5) **性能测试 (Oldking)**: 使用 [@Oldking/Superbench](https://www.oldking.net/350.html) 提供的测试脚本进行性能测试，感谢测速脚本作者。
 
 ## 特别感谢
 v2Fly 官方电报群、v2Fly 官方电报水群、其他在 README 页面提到的个人或团体 与 愿意使用这个脚本的你们
