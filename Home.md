@@ -7,7 +7,7 @@ bash <(curl -sL https://raw.githubusercontent.com/phlinhng/v2ray-tcp-tls-web/mas
 + **支持的配置 ( 可共存 )**
   + V2Ray TCP+TLS+Web ( 采用 Domainsocket )
   + V2Ray WSS+Web+CDN
-  + Trojan-go
+  + Trojan-Go
 + **默认采用** [**Domain Socket**](https://guide.v2fly.org/advanced/tcp_tls_shunt_proxy.html#domain-socket)
 + **自动更新 TLS 证书**
 + **自动更新 geoip.dat, geosite.dat**
