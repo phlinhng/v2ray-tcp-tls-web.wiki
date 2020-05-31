@@ -5,7 +5,7 @@ bash <(curl -sL https://raw.githubusercontent.com/phlinhng/v2ray-tcp-tls-web/mas
 內存低於 512M 的机器可以使用不含其余部件的[精简版](./精简版)
 ## 特色
 + **支持的配置 ( 可共存 )**
-  + V2Ray TCP+TLS+Web ( 采用 Domainsocket )
+  + V2Ray TCP+TLS+Web
   + V2Ray WSS+Web+CDN
   + Trojan-Go
 + **默认采用** [**Domain Socket**](https://guide.v2fly.org/advanced/tcp_tls_shunt_proxy.html#domain-socket)
