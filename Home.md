@@ -18,7 +18,9 @@ bash <(curl -sL https://raw.githubusercontent.com/phlinhng/v2ray-tcp-tls-web/mas
    + 开启 swap、安装 TCP 加速内核、测速脚本、卸载阿里云盾
 
 ## 最新公告
-
+### 2020-05-31
+1. v1.1.5 发布，修复域名解析检测。
+2. [phlinhng/v2ray-tcp-tls-web#11](https://github.com/phlinhng/v2ray-tcp-tls-web/issues/11)
 
 ## 支持系统
 + Debian 9+
