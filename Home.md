@@ -18,6 +18,9 @@ bash <(curl -sL https://raw.githubusercontent.com/phlinhng/v2ray-tcp-tls-web/mas
    + 开启 swap、安装 TCP 加速内核、测速脚本、卸载阿里云盾
 
 ## 最新公告
+### 2020-06-05
+Trojan-go 将于 v0.6 更新配置文件格式，到时候脚本会推出相应更新，并自动为己经安装了 Trojan-go v0.5 版本的用户自动升级配置文件。
+
 ### 2020-05-31
 1. v1.1.5 发布，修复域名解析检测。
 2. [phlinhng/v2ray-tcp-tls-web#11](https://github.com/phlinhng/v2ray-tcp-tls-web/issues/11)
