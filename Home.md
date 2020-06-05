@@ -19,7 +19,7 @@ bash <(curl -sL https://raw.githubusercontent.com/phlinhng/v2ray-tcp-tls-web/mas
 
 ## 最新公告
 ### 2020-06-05
-Trojan-go 将于 v0.6 更新配置文件格式，到时候脚本会推出相应更新，并自动为己经安装了 Trojan-go v0.5 版本的用户升级配置文件。
+Trojan-go 将于 v0.6 更新配置文件格式，到时候脚本会推出相应更新，运行新脚本会自动为己经安装了 Trojan-go v0.5 版本的用户升级配置文件。
 
 ### 2020-05-31
 1. v1.1.5 发布，修复域名解析检测。
