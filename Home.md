@@ -20,10 +20,6 @@ bash <(curl -sL https://raw.githubusercontent.com/phlinhng/v2ray-tcp-tls-web/mas
 ## 最新公告
 ### 2020-06-8
 v1.1.8 发布，修复了 V2Ray 新官方脚本带来的一些问题。 ( 感谢 [@goodffd](https://github.com/goodffd) 协助测试 )
-### 2020-06-07
-v1.1.6 发布
-1. 增加证书状态查看功能   
-2. 更改 Trojan-go 配置文件为 v0.6+ 格式，请先[升级脚本](./升级脚本)再升级 Trojan-go。
 
 ### 2020-05-31
 1. v1.1.5 发布，修复域名解析检测。
