@@ -22,3 +22,8 @@ echo "net.core.default_qdisc=cake" >> /etc/sysctl.conf
 echo "net.ipv4.tcp_congestion_control=bbr" >> /etc/sysctl.conf
 sysctl -p
 ```
+
+## 检查 BBR 是否生效
+```sh
+sysctl net.ipv4.tcp_available_congestion_control
+```
