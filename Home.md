@@ -18,6 +18,8 @@ bash <(curl -sL https://raw.githubusercontent.com/phlinhng/v2ray-tcp-tls-web/mas
    + 开启 swap、安装 TCP 加速内核、测速脚本、卸载阿里云盾
 
 ## 最新公告
+### 2020-06-09
+v1.1.9 发布，电报代理现在不再依赖 docker，大幅減少内存占用。
 ### 2020-06-08
 v1.1.8 发布，修复了 V2Ray 新官方脚本带来的一些问题。 ( 感谢 [@goodffd](https://github.com/goodffd) 协助测试 )
 
