@@ -2,16 +2,20 @@ ubuntu 18.04.4 版本开始默认采用 5.3 版内核，若你的 VPS 提供的 
 
 ## 更换 5.3 版内核
 1. 检查目前所用的内核版本。若己经是 5.x 版本，则不需要更换。
-```
+```sh
 uname -r
 ```
 2. 安装新版内核
-```
+```sh
 apt-get install --install-recommends linux-generic-hwe-18.04
 ```
 3. 重启 VPS
-```
+```sh
 reboot
+```
+4. 移除旧版内核
+```sh
+apt-get autoremove -y
 ```
 
 ## 开启原版 BBR
