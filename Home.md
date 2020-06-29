@@ -18,6 +18,8 @@ bash <(curl -sL https://raw.githubusercontent.com/phlinhng/v2ray-tcp-tls-web/mas
    + 开启 swap、安装 TCP 加速内核、测速脚本、卸载阿里云盾
 
 ## 最新公告
+### 2020-06-28
+v1.2.1 发布，修复 Trojan-Go 路径 bug。Trojan-Go 不能启动的人请更新脚本后用新版脚本更新 Trojan-Go。 ( 感谢 [@wangfeng35](https://github.com/wangfeng35) )
 ### 2020-06-11
 v1.1.9 发布，电报代理现在不再依赖 docker，大幅減少内存占用。
 ### 2020-06-08
