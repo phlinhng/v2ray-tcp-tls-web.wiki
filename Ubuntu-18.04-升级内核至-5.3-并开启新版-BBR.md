@@ -26,6 +26,7 @@ apt-get autoremove -y
 ```
 
 ## 开启原版 BBR
+`xanmod` 内核安装完即自动开启 bbr，此步骤可跳过。
 ```sh
 modprobe tcp_bbr
 echo "tcp_bbr" >> /etc/modules-load.d/modules.conf
