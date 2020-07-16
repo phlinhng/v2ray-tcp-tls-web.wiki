@@ -10,7 +10,7 @@ uname -r
 ```sh
 apt-get install --install-recommends linux-generic-hwe-18.04
 ```
-+ 第三方內核 xanmod
++ 第三方內核 xanmod （目前最新为 `5.7.9-xanmod1`）
 ```sh
 apt-get install gnupg2 -y
 echo 'deb http://deb.xanmod.org releases main' | tee /etc/apt/sources.list.d/xanmod-kernel.list && wget -qO - https://dl.xanmod.org/gpg.key | apt-key add -
