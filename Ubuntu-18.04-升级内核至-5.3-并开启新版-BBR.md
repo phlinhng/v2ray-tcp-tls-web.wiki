@@ -6,8 +6,14 @@ ubuntu 18.04.4 版本开始默认采用 5.3 版内核，若你的 VPS 提供的 
 uname -r
 ```
 2. 安装新版内核
++ 官方 5.3
 ```sh
 apt-get install --install-recommends linux-generic-hwe-18.04
+```
++ 第三方內核 xanmod
+```sh
+echo 'deb http://deb.xanmod.org releases main' | tee /etc/apt/sources.list.d/xanmod-kernel.list && wget -qO - https://dl.xanmod.org/gpg.key | apt-key add -
+apt update && apt install linux-xanmod -y
 ```
 3. 重启 VPS
 ```sh
