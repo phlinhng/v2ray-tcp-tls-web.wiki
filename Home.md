@@ -17,9 +17,10 @@ bash <(curl -sL https://raw.githubusercontent.com/phlinhng/v2ray-tcp-tls-web/mas
    + 开启 swap、安装 TCP 加速内核、测速脚本、卸载阿里云盾
 
 ## 最新公告
+### 2020-08-02
+v1.3.0 发布，配合 TLS分流器更新，现在不再依赖 caddy 进行 https 跳转并支持 ecc 证书。
 ### 2020-06-28
 v1.2.1 发布，修复 Trojan-Go 路径 bug。Trojan-Go 不能启动的人请更新脚本后用新版脚本更新 Trojan-Go。 ( 感谢 [@wangfeng35](https://github.com/wangfeng35) )
-
 
 ## 支持系统
 + Debian 9+
