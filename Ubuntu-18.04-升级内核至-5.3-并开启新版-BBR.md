@@ -5,7 +5,7 @@ ubuntu 18.04.4 版本开始默认采用 5.3 版内核，若你的 VPS 提供的 
 ```sh
 uname -r
 ```
-2. 安装新版内核
+2. 安装新版内核（以下两者择一）
 + 官方 5.3
 ```sh
 apt-get install --install-recommends linux-generic-hwe-18.04
