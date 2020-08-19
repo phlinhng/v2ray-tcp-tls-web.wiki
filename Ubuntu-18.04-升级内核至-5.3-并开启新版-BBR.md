@@ -38,5 +38,6 @@ sysctl -p
 ## 检查 BBR 是否生效
 ```sh
 sysctl net.core.default_qdisc
+sysctl net.ipv4.tcp_congestion_control
 sysctl net.ipv4.tcp_available_congestion_control
 ```
