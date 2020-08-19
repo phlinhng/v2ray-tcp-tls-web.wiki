@@ -22,7 +22,7 @@ reboot
 ```
 4. 移除旧版内核
 ```sh
-apt-get autoremove -y --purge
+apt-get update && apt-get upgrade -y && apt-get autoremove -y --purge
 ```
 
 ## 开启原版 BBR
