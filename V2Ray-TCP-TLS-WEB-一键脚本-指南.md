@@ -46,7 +46,7 @@ DigitalOcean, Linode, Vultr 这三家己经被广大人民群众玩坏了，是�
 + [DNSPod国际版](https://www.dnspod.com/) 注冊需要挂代理+英文浏览器语言，只要提供邮箱即可。无论解析生效和查询速度皆比 Freenom 的预设 DNS 快很多，强烈推荐给用 Freenom 域名的人。
 + [DNSLA](https://www.dns.la/), [DNSDun](https://www.dnsdun.com/) 国内的免费智能 DNS 托管，注冊不用实名认证，绑定到国外主机不需要备案。
 
-## [安装 TCP+TLS+WEB 新三件套](./安装-TCP-TLS-WEB-新三件套)
+## [安装 TCP+TLS+WEB 新三件套](./安装说明)
 设置好域名解析后，就可以开始进行 TCP+TLS+WEB 新三件套的安装。    
 先安装 curl
 ```
