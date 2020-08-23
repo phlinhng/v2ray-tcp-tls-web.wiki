@@ -3,7 +3,7 @@
 ## 前置准备
 ### 1. 购买 VPS
 想要建自己的梯子，购买一个线路好的VPS是必要的。以下是几个目前 (2020) 状况不错的推荐线路与有卖该线路商家，供参考。列出的商家只代表他们有卖该产品，不做任何推荐。
-#### 三网友好
+#### 电信友好 / 三网友好
 + **美西洛杉矶  CN2 GIA**: Gigsgigscloud, Bandwagonhost, Dmit.io, Moecloud
 + **美西圣何塞  CN2 GIA**: Kuaichedaom, Moecloud
 + **德法兰克福  CN2 GIA**: Kuaichedao, Moecloud
@@ -11,20 +11,18 @@
 + **俄罗斯伯力  CN2 GIA**: Rfchost, Gcore, OLVPS
 + **日本东京都  CN2 GIA**: Gigsgigscloud
 + **日本东京都 Softbank**: Gigsgigscloud, Tmhhost
-
-#### 电信友好
-+ **美西圣何塞 CN2 GIA**: hostyun
++ 只有三网都走 GIA 的路由才是三网友好，下订前请先确认
 
 #### 联通友好
-联通只要是条线路都跑得起来，日本机房表现优秀，相较于电信和移动多了一些选择。
+联通只要是条线路都跑得起来，NTT 效果奇佳，相较于电信和移动多了一些选择。
++ **日本 NTT**: Vultr Tokyo
 + **日本 IIJ**: OneVPS
 + **日本 Softbank**: Gigsgigscloud
-+ 谷歌云东京机房、谷歌云大阪机房
+
 #### 移动友好
-移动以线路香港和台湾机房表现最好。但是移动奇葩在于是别家的好线路他家绕路，他家的好线路别家绕路，所以移动最好选移动友好机房或三网 CN2 GIA。
-+ **香港方向**: Gigsgiscloud ( HK-Global 系列足矣), Kuaichedao, HKServersolution, Bandwagonhost, Dmit.io
+移动以香港线路和台湾线路表现最好。但是移动奇葩在于是别家的好线路他家绕路，他家的好线路别家绕路，所以移动最好选移动友好机房或三网 CN2 GIA。
++ **香港方向**: Gigsgiscloud ( HK-Global 系列), Kuaichedao, Bandwagonhost, Dmit.io
 + **台湾方向**: Kuaichedao
-+ 谷歌云香港机房 (谷歌云台湾机房绕香港，不推荐)   
  
 ps. 移动和香港 PCCW 有说不清道不明的 py 交易关系
 #### 灵车三巨头
