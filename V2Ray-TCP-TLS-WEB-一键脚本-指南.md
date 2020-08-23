@@ -11,6 +11,7 @@
 + **俄罗斯伯力  CN2 GIA**: Rfchost, Gcore, OLVPS
 + **日本东京都  CN2 GIA**: Gigsgigscloud
 + **日本东京都 Softbank**: Gigsgigscloud, Tmhhost    
+    
 ps. 只有三网都走 GIA 的路由才是三网友好，下订前请先确认
 
 #### 联通友好
