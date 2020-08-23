@@ -5,8 +5,9 @@
 想要建自己的梯子，购买一个线路好的VPS是必要的。以下是几个目前 (2020) 状况不错的推荐线路与有卖该线路商家，供参考。列出的商家只代表他们有卖该产品，不做任何推荐。
 #### 三网友好
 + **美西洛杉矶  CN2 GIA**: Gigsgigscloud, Bandwagonhost, Dmit.io, Moecloud
-+ **美西圣何塞  CN2 GIA**: Kuaichedao
-+ **德法兰克福  CN2 GIA**: Kuaichedao
++ **美西圣何塞  CN2 GIA**: Kuaichedaom, Moecloud
++ **德法兰克福  CN2 GIA**: Kuaichedao, Moecloud
++ **英格兰伦敦  CN2 GIA**: Moecloud
 + **俄罗斯伯力  CN2 GIA**: Rfchost, Gcore, OLVPS
 + **日本东京都  CN2 GIA**: Gigsgigscloud
 + **日本东京都 Softbank**: Gigsgigscloud, Tmhhost
