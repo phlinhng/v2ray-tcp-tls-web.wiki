@@ -1,8 +1,9 @@
-## V2Ray TCP+TLS+Web , V2Ray WSS+CDN , Trojan-Go 三合一脚本
-新版本开发中
+## VLESS TCP+TLS / VMess WSS+CDN / Trojan-go 三合一脚本
+```sh
+curl -fsSL https://raw.githubusercontent.com/phlinhng/v2ray-tcp-tls-web/vless/src/v2gun.sh -o ~/v2gun.sh && bash ~/v2gun.sh
+```
 
-## 预告
-1. 支持 VLESS
+## 特色
+1. VLESS+TCP+TLS, VMess+WSS+CDN, Trojan-Go 共存
 2. v2ray-core 前置，分流效率更高
-3. VLESS+TCP+TLS, VMess+WSS+CDN, Trojan-Go 共存
-4. CentOS support
+3. 支持 Debian 9+ / Ubuntu 16+ / CentOS 7+
