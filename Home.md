@@ -7,3 +7,7 @@ curl -fsSL https://raw.githubusercontent.com/phlinhng/v2ray-tcp-tls-web/vless/sr
 1. VLESS+TCP+TLS, VMess+WSS+CDN, Trojan-Go 共存
 2. v2ray-core 前置，分流效率更高
 3. 支持 Debian 9+ / Ubuntu 16+ / CentOS 7+
+
+## 最新公告
+### 2020-09-24
+2.0 脚本测试版上线，代号 `v2gun`。
