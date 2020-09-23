@@ -19,4 +19,3 @@ bash <(curl -sL https://raw.githubusercontent.com/phlinhng/v2ray-tcp-tls-web/mas
 ## 支持系统
 + Debian 9+
 + Ubuntu 16.04+
-+ 推荐使用 Ubuntu 18.04
