@@ -11,3 +11,6 @@ curl -fsSL https://raw.githubusercontent.com/phlinhng/v2ray-tcp-tls-web/vless/sr
 ## 最新公告
 ### 2020-09-24
 2.0 脚本测试版上线，代号 `v2gun`。
+
+## 电报群组
+https://t.me/technologyshare
