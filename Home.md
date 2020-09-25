@@ -1,4 +1,4 @@
-## VLESS TCP+TLS / VMess WSS+CDN / Trojan-go 三合一脚本
+## VLESS TCP+TLS, VMess WSS+CDN, Trojan-Go 三合一脚本
 ```sh
 curl -fsSL https://raw.githubusercontent.com/phlinhng/v2ray-tcp-tls-web/vless/src/v2gun.sh -o ~/v2gun.sh && bash ~/v2gun.sh
 ```
