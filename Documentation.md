@@ -1,4 +1,11 @@
-## configurations path
+## configurations path (v2gun)
++ v2ray-core: 
+  + `/usr/local/etc/v2ray/03_routing.json`
+  + `/usr/local/etc/v2ray/05_inbounds.json`
+  + `/usr/local/etc/v2ray/06_outbounds.json`
++ trojan-go: `/etc/trojan-go/config.json`
+
+## configurations path (v2script)
 + v2ray-core: 
   + before v2script v1.1.6: `/etc/v2ray/config.json`
   + `/usr/local/etc/v2ray/config.json`
