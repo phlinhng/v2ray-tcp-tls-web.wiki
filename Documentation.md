@@ -4,6 +4,9 @@
   + `/usr/local/etc/v2ray/05_inbounds.json`
   + `/usr/local/etc/v2ray/06_outbounds.json`
 + trojan-go: `/etc/trojan-go/config.json`
++ nginx:
+  + debian/ubuntu: `/etc/nginx/sites-available/v2gun.conf`
+  + centos: `/etc/nginx/conf.d/v2gun.conf`
 
 ## configurations path (v2script)
 + v2ray-core: 
