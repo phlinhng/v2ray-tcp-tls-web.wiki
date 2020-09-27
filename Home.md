@@ -9,6 +9,8 @@ curl -fsSL https://raw.githubusercontent.com/phlinhng/v2ray-tcp-tls-web/vless/sr
 + 支持 Debian 9+ / Ubuntu 16+ / CentOS 7+
 
 ## 最新公告
+### 2020-09-27
+增加 VLESS XTLS 支持、Trojan-Go WS 支持。
 ### 2020-09-24
 2.0 脚本测试版上线，代号 `v2gun`。
 
