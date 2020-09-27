@@ -4,7 +4,7 @@ curl -fsSL https://raw.githubusercontent.com/phlinhng/v2ray-tcp-tls-web/vless/sr
 ```
 
 ## 特色
-+ VLESS+TCP+TLS, VMess+WSS+CDN, Trojan-Go 共存，支持 11 种协议组合、17 种连接方式
++ VLESS, VMess, Trojan-Go 共存，支持 11 种协议组合、17 种连接方式
 + v2ray-core 前置，分流效率更高
 + 支持 Debian 9+ / Ubuntu 16+ / CentOS 7+
 
