@@ -1,4 +1,4 @@
-## VLESS / VMess / Trojan-Go 万能脚本
+## VLESS / VMess / Trojan-Go / Shadowsocks 万能脚本
 ```sh
 curl -fsSL https://raw.githubusercontent.com/phlinhng/v2ray-tcp-tls-web/vless/src/v2gun.sh -o ~/v2gun.sh && bash ~/v2gun.sh
 ```
