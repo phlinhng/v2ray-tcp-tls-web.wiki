@@ -7,6 +7,7 @@ curl -fsSL https://raw.githubusercontent.com/phlinhng/v2ray-tcp-tls-web/vless/sr
 + VLESS, VMess, Trojan-Go, Shadowsocks 共存，支持 12 种协议组合、19 种连接方式
 + v2ray-core 前置，分流效率更高
 + 支持 Debian 9+ / Ubuntu 16+ / CentOS 7+
++ 支持 IPv4 / IPv6
 
 ## 最新公告
 ### 2020-10-16
